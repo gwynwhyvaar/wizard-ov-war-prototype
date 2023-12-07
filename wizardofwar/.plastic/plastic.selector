@@ -1,0 +1,4 @@
+repository "wizardofwar@aayoks@cloud"
+  path "/"
+    br "/main"
+    co "/main"
