@@ -80,3 +80,5 @@ com.unity.ads@2.0.8
 /wizardofwar/Library/PackageCache/com.unity.ads@2.0.8
 /wizardofwar/*.vsconfig
 Library
+*.log
+Temp
