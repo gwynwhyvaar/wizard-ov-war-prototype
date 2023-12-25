@@ -3,7 +3,37 @@ guid: 764bfbd840441804e879225113f59cef
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cloth
+    second: {fileID: 2100000, guid: ae376b40b64d7b8439c2b5c4662a6d86, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: hat
+    second: {fileID: 2100000, guid: 05ea6b8e3a1e7cb4799304f862dde166, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: hem
+    second: {fileID: 2100000, guid: 56fc9abf4f6b8204198efa33b33b17e8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lock
+    second: {fileID: 2100000, guid: c76e25d689deb1546b75dae237fc009e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: shoul
+    second: {fileID: 2100000, guid: 8c2c2b071d2ff6a42bdf3cf22a5305f4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tuft
+    second: {fileID: 2100000, guid: 9550a8b7448355247b26f8b8690720ac, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
