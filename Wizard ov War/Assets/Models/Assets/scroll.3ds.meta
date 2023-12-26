@@ -3,7 +3,17 @@ guid: 9793e424bb192a14baf2dce7c153c8cd
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: scoll_body_mat
+    second: {fileID: 2100000, guid: 3b30f90fd1ba6494488421fe08814f5a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: scroll_paper_mat
+    second: {fileID: 2100000, guid: 9e2284c5facf8f34081e4e536d685e5b, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

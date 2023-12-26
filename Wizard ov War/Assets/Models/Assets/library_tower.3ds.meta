@@ -3,7 +3,12 @@ guid: 4686b4ef7d51fe04d8a97ae8902547e6
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _catthedral_entr
+    second: {fileID: 2100000, guid: 3eab2bbdb4889964795a9f1d7ea32146, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

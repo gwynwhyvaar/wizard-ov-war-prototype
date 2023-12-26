@@ -3,7 +3,17 @@ guid: 6db59ed792d2e2c4a8a0f5b3ca5d380d
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _pyramid
+    second: {fileID: 2100000, guid: a3e80b11c314bec4480210d9ad0f0c86, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _well_water
+    second: {fileID: 2100000, guid: 302cc3a395905c04494b643463681b75, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

@@ -3,7 +3,17 @@ guid: 339b5fb7904745644bd069dc1a8e3f23
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _bark
+    second: {fileID: 2100000, guid: 39275439b270c0c4e9f5c10cd7833dde, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _fern
+    second: {fileID: 2100000, guid: dcf008e75b5adef4198249496ec03e8a, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
