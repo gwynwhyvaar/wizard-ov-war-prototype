@@ -2,6 +2,13 @@ using UnityEngine;
 
 public class PlayerMovement : MonoBehaviour
 {
+    const string HORIZONTAL_INPUT_AXIS = "Horizontal";
+    const string VERTICAL_INPUT_AXIS = "Vertical";
+    const string JUMP_BUTTON_NAME = "Jump";
+
+    [SerializeField] float _movementSpeed = 6f;
+    [SerializeField] float _jumpForce = 5f;
+
     private Rigidbody _rigidBody;
     // Start is called before the first frame update
     void Start()
@@ -12,25 +19,14 @@ public class PlayerMovement : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Space))
+        float horizontalInput = Input.GetAxis(HORIZONTAL_INPUT_AXIS);
+        float verticalInput = Input.GetAxis(VERTICAL_INPUT_AXIS);
+
+        _rigidBody.velocity = new Vector3(horizontalInput * _movementSpeed, _rigidBody.velocity.y, verticalInput * _movementSpeed);
+
+        if (Input.GetButtonDown(JUMP_BUTTON_NAME))
         {
-            _rigidBody.velocity = new Vector3(0, 5, 0);
-        }
-        if (Input.GetKey(KeyCode.UpArrow))
-        {
-            _rigidBody.velocity = new Vector3(0, 0, 5);
-        }
-        if (Input.GetKey(KeyCode.RightArrow))
-        {
-            _rigidBody.velocity = new Vector3(5, 0, 0);
-        }
-        if (Input.GetKey(KeyCode.DownArrow))
-        {
-            _rigidBody.velocity = new Vector3(0, 0, -5);
-        }
-        if (Input.GetKey(KeyCode.LeftArrow))
-        {
-            _rigidBody.velocity = new Vector3(-5, 0, 0);
+            _rigidBody.velocity = new Vector3(_rigidBody.velocity.x, _jumpForce, _rigidBody.velocity.z);
         }
     }
 }
