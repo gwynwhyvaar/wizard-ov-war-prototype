@@ -353,7 +353,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 3938772945120414271, guid: b24312da2d73a1549b58228f17732156,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1902985898}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 4459273420049354885, guid: b24312da2d73a1549b58228f17732156,
         type: 3}
@@ -3020,6 +3024,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d54fb5193bd9cc438b4b164039e5b82, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!4 &1314798813 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3938772945120414271, guid: b24312da2d73a1549b58228f17732156,
+    type: 3}
+  m_PrefabInstance: {fileID: 103960020}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1342059346
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4666,7 +4676,7 @@ Camera:
     height: 1
   near clip plane: 0.3
   far clip plane: 1000
-  field of view: 60
+  field of view: 17.305054
   orthographic: 0
   orthographic size: 5
   m_Depth: -1
@@ -4692,13 +4702,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1902985895}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.08157802, y: 0.008045278, z: -0.012167631, w: 0.9965602}
-  m_LocalPosition: {x: 38.77, y: 9.22, z: -37.21}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalRotation: {x: 0.263221, y: -0.024907444, z: -0.06859679, w: 0.96197134}
+  m_LocalPosition: {x: -11.64532, y: 801.4689, z: -1138.1635}
+  m_LocalScale: {x: 25.107327, y: 25.107327, z: 25.107327}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 890.631, y: -539.184, z: -541.33203}
+  m_Father: {fileID: 1314798813}
+  m_LocalEulerAnglesHint: {x: 869.922, y: -552.575, z: -188.554}
 --- !u!114 &1902985899
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5367,4 +5377,3 @@ SceneRoots:
   - {fileID: 124998431}
   - {fileID: 91173338}
   - {fileID: 103960020}
-  - {fileID: 1902985898}

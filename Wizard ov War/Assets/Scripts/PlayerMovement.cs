@@ -2,10 +2,11 @@ using UnityEngine;
 
 public class PlayerMovement : MonoBehaviour
 {
+    private Rigidbody _rigidBody;
     // Start is called before the first frame update
     void Start()
     {
-
+        _rigidBody = GetComponent<Rigidbody>();
     }
 
     // Update is called once per frame
@@ -13,15 +14,23 @@ public class PlayerMovement : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.Space))
         {
-            GetComponent<Rigidbody>().velocity = new Vector3(0, 5, 0);
+            _rigidBody.velocity = new Vector3(0, 5, 0);
         }
         if (Input.GetKey(KeyCode.UpArrow))
         {
-            GetComponent<Rigidbody>().velocity = new Vector3(0, 0, 5);
+            _rigidBody.velocity = new Vector3(0, 0, 5);
         }
         if (Input.GetKey(KeyCode.RightArrow))
         {
-            GetComponent<Rigidbody>().velocity = new Vector3(5, 0, 0);
+            _rigidBody.velocity = new Vector3(5, 0, 0);
+        }
+        if (Input.GetKey(KeyCode.DownArrow))
+        {
+            _rigidBody.velocity = new Vector3(0, 0, -5);
+        }
+        if (Input.GetKey(KeyCode.LeftArrow))
+        {
+            _rigidBody.velocity = new Vector3(-5, 0, 0);
         }
     }
 }
