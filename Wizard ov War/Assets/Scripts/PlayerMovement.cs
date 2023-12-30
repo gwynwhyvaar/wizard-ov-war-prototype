@@ -9,6 +9,9 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] float _movementSpeed = 6f;
     [SerializeField] float _jumpForce = 5f;
 
+    [SerializeField] Transform _groundCheckTransform;
+    [SerializeField] LayerMask _groundLayerMask;
+
     private Rigidbody _rigidBody;
     // Start is called before the first frame update
     void Start()
@@ -24,9 +27,11 @@ public class PlayerMovement : MonoBehaviour
 
         _rigidBody.velocity = new Vector3(horizontalInput * _movementSpeed, _rigidBody.velocity.y, verticalInput * _movementSpeed);
 
-        if (Input.GetButtonDown(JUMP_BUTTON_NAME))
+        if (Input.GetButtonDown(JUMP_BUTTON_NAME) && IsPlayerOnGround())
         {
             _rigidBody.velocity = new Vector3(_rigidBody.velocity.x, _jumpForce, _rigidBody.velocity.z);
         }
     }
+
+    bool IsPlayerOnGround() => Physics.CheckSphere(_groundCheckTransform.position, 0.1f, _groundLayerMask);
 }
