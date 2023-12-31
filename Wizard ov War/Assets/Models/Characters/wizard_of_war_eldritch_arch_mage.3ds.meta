@@ -3,7 +3,97 @@ guid: b34cde728c20c30478344b3e9702422c
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: -- default --
+    second: {fileID: 2100000, guid: 0414d2d46aee18548864b7f5e8f0a624, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _bark
+    second: {fileID: 2100000, guid: b89eb4e29ff41f8429cece34f730798c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _eyes
+    second: {fileID: 2100000, guid: 92f6de096f3d8c543922ab8c3a662101, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _orb
+    second: {fileID: 2100000, guid: 0746917bc9d3ebb4994366d86f6155d9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _skin
+    second: {fileID: 2100000, guid: 1ef7c09d3a35f2a4d9ca81494bb8d267, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: arm-skin
+    second: {fileID: 2100000, guid: 630ecb7dcc3826740a216fe848255940, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: beard
+    second: {fileID: 2100000, guid: bed501aa2efa3584d82e9511450a6f8d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cloak
+    second: {fileID: 2100000, guid: 412bbc5658ff9164faa7af7164603597, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cloak-hem
+    second: {fileID: 2100000, guid: a3088d267e21ebf41bba84fb6e2ba508, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: emerald_orb
+    second: {fileID: 2100000, guid: fc808610fd0d18741b6895e2f250e424, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: gloves
+    second: {fileID: 2100000, guid: a8743a068d73f574ca0b652f618457ed, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: hair - base
+    second: {fileID: 2100000, guid: c1f0a09a78d1fca4cbf48cf2170279b1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: nails
+    second: {fileID: 2100000, guid: 314ceccd418e8874a8f54bb5cdbf3ee5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tentacle_body_ma
+    second: {fileID: 2100000, guid: f495d15832a53694c86e93b4bcc414ac, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tentacle_claw_ma
+    second: {fileID: 2100000, guid: facb6b02d9ced0842a0e6bc46d2c14ba, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tentacle_sucker_
+    second: {fileID: 2100000, guid: ff4f2ac19e3912b4dbf0eec7c44eaaf4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: wing-frame
+    second: {fileID: 2100000, guid: 0785e29a343ac094b87344f3c66d0b70, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: wing-innard
+    second: {fileID: 2100000, guid: cf12f6b0fb34dc54db4142e50970b0bb, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

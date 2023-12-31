@@ -3,7 +3,12 @@ guid: 366d8b351b020af449b48a367dd2021c
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mage_pylantir_or
+    second: {fileID: 2100000, guid: 5222e038e4c6d164cbd7fbb625801745, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

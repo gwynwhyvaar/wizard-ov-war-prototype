@@ -3,7 +3,27 @@ guid: 95d20ad990ab20145b896df634368375
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: eyes
+    second: {fileID: 2100000, guid: e976df25960d0b841aa08e99d7b77e2f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: horn
+    second: {fileID: 2100000, guid: ccf35952537b1ab4cb1addf7509abf34, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: skin
+    second: {fileID: 2100000, guid: 6e1609623c4f0784c89cafe6ea451a63, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: wing_inner
+    second: {fileID: 2100000, guid: ceedd80c8386d144dba16cacc29589f4, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
