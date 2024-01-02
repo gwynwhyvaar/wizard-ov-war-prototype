@@ -3,7 +3,17 @@ guid: 72c0462f2792a92488f59e9aa0186da4
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: staff_crystal_ma
+    second: {fileID: 2100000, guid: a7c6ac3e09bbf8f4aa4f1b434a5012ac, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: staff_mat
+    second: {fileID: 2100000, guid: c6962b906575dcd40adb50ecd89392d5, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

@@ -350,6 +350,10 @@ PrefabInstance:
         type: 3}
       insertIndex: -1
       addedObject: {fileID: 1902985898}
+    - targetCorrespondingSourceObject: {fileID: 3938772945120414271, guid: b24312da2d73a1549b58228f17732156,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1999390549}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 4459273420049354885, guid: b24312da2d73a1549b58228f17732156,
         type: 3}
@@ -3828,6 +3832,95 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: be0cc786760702446ab3d4420f3777cb, type: 3}
+--- !u!1001 &1999390548
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1314798813}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 72c0462f2792a92488f59e9aa0186da4,
+        type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.1975018
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 72c0462f2792a92488f59e9aa0186da4,
+        type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.94303244
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 72c0462f2792a92488f59e9aa0186da4,
+        type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.1975014
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 72c0462f2792a92488f59e9aa0186da4,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 72c0462f2792a92488f59e9aa0186da4,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -10.1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 72c0462f2792a92488f59e9aa0186da4,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 8.6
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 72c0462f2792a92488f59e9aa0186da4,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.88937736
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 72c0462f2792a92488f59e9aa0186da4,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.43201846
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 72c0462f2792a92488f59e9aa0186da4,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.060805682
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 72c0462f2792a92488f59e9aa0186da4,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.13664034
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 72c0462f2792a92488f59e9aa0186da4,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 48.75
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 72c0462f2792a92488f59e9aa0186da4,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 20.066
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 72c0462f2792a92488f59e9aa0186da4,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 26.635
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 72c0462f2792a92488f59e9aa0186da4,
+        type: 3}
+      propertyPath: m_Name
+      value: wizard_of_war_staff
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 72c0462f2792a92488f59e9aa0186da4, type: 3}
+--- !u!4 &1999390549 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 72c0462f2792a92488f59e9aa0186da4,
+    type: 3}
+  m_PrefabInstance: {fileID: 1999390548}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &2009394896
 PrefabInstance:
   m_ObjectHideFlags: 0
