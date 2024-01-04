@@ -1090,6 +1090,16 @@ PrefabInstance:
       propertyPath: m_Name
       value: Character
       objectReference: {fileID: 0}
+    - target: {fileID: 3938772945120414271, guid: b24312da2d73a1549b58228f17732156,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 480
+      objectReference: {fileID: 0}
+    - target: {fileID: 3938772945120414271, guid: b24312da2d73a1549b58228f17732156,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 339
+      objectReference: {fileID: 0}
     - target: {fileID: 6130830461272107117, guid: b24312da2d73a1549b58228f17732156,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -1138,6 +1148,16 @@ PrefabInstance:
     - target: {fileID: 6130830461272107117, guid: b24312da2d73a1549b58228f17732156,
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7396937639697536729, guid: b24312da2d73a1549b58228f17732156,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7396937639697536729, guid: b24312da2d73a1549b58228f17732156,
+        type: 3}
+      propertyPath: _shouldSpin
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
