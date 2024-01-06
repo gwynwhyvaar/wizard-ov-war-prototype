@@ -3,7 +3,17 @@ guid: 683e46129e80d9c47a626f5117e53a12
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _balloon
+    second: {fileID: 2100000, guid: 1d6cb3e887e45b84cab4bc2190028292, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _ship_hull
+    second: {fileID: 2100000, guid: 114c8dfb961601f4c9cd6288044ee179, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

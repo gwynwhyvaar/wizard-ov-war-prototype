@@ -3,7 +3,12 @@ guid: ba0d15b2765076a47b01a12c1acfb53e
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _black_flame
+    second: {fileID: 2100000, guid: 7294995fc69e9b24e8b8137a2cb51ccd, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
