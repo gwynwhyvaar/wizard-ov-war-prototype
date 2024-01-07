@@ -3,7 +3,37 @@ guid: 62280bb0bcc86ba4097ac620f3582eeb
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _bark
+    second: {fileID: 2100000, guid: adf09ebf103a811409d29ad854b625aa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _beard
+    second: {fileID: 2100000, guid: 264aa1fb037748f48ae0630e9952ca67, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _eyes
+    second: {fileID: 2100000, guid: 78e3f04d7cd587b47a7d29b101367bec, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _orb
+    second: {fileID: 2100000, guid: b08214f98ecf4ad45ab03cdc5def825a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _skin
+    second: {fileID: 2100000, guid: f10c8d2f523f85e4bb088103bcc5fc8c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: hair - base
+    second: {fileID: 2100000, guid: d466211cb96eb2647a58bc09d5230787, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

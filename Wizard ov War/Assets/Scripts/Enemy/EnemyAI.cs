@@ -1,0 +1,17 @@
+using UnityEngine;
+using UnityEngine.AI;
+
+public class EnemyAI : MonoBehaviour
+{
+    [SerializeField] Transform _targetTransform;
+    private NavMeshAgent _navMeshAgent;
+    // Start is called before the first frame update
+    void Start()
+    {
+        _navMeshAgent = GetComponent<NavMeshAgent>();
+    }
+
+    // Update is called once per frame
+    void Update() => ChasePlayer();
+    void ChasePlayer() => _navMeshAgent.SetDestination(_targetTransform.position);
+}
