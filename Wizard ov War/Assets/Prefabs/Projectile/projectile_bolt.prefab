@@ -260,7 +260,7 @@ Rigidbody:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6777626403874609724}
   serializedVersion: 4
-  m_Mass: 1
+  m_Mass: 10
   m_Drag: 0
   m_AngularDrag: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
@@ -293,5 +293,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _projectileRigidBody: {fileID: 7712799736096682225}
   _projectileLaunchForce: 500
-  _destroyAfterSeconds: 5
+  _destroyAfterSeconds: 0.5
   _damagePoint: 10
+  _isPlayerTarget: 0
+  _collisionEffect: {fileID: 3294122625917423310, guid: acb9965312f6a91428e612f2954c0dc4,
+    type: 3}

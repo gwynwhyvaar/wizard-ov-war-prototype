@@ -13,7 +13,7 @@ public class StartScript : MonoBehaviour
             Debug.Log("In enter event");
             try
             {
-                SceneManager.LoadScene("Arena_one");
+                SceneManager.LoadScene("ArenaLevel");
             }
             catch (Exception e)
             {

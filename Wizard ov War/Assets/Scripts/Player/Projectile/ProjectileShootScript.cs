@@ -6,11 +6,10 @@ public class ProjectileShootScript : MonoBehaviour
     [SerializeField] float _projectileLaunchForce = 50f;
     [SerializeField] float _destroyAfterSeconds = 5f;
     [SerializeField, Range(10, 100)] float _damagePoint = 10.0f;
-    [SerializeField] bool _isPlayerTarget;
+    [SerializeField] bool _isPlayerTarget, _isHarmless;
 
     const string ENEMY_TAG_NAME = "mage";
     const string PLAYER_TAG_NAME = "Player";
-
     public float DamagePoint
     {
         get
@@ -31,18 +30,19 @@ public class ProjectileShootScript : MonoBehaviour
     private void OnCollisionEnter(Collision collision)
     {
         var tag = (_isPlayerTarget) ? PLAYER_TAG_NAME : ENEMY_TAG_NAME;
-        if (collision != null && collision.gameObject != null && collision.gameObject.tag.Equals(tag))
+        if (collision != null && collision.gameObject != null && collision.gameObject.tag.Equals(tag) && !_isHarmless)
         {
             GameObjectHealth gameObjectHealth = collision.transform.GetComponent<GameObjectHealth>();
             if (gameObjectHealth != null)
             {
                 gameObjectHealth.Damage(_damagePoint);
-                Destroy(gameObject, _destroyAfterSeconds);
+                Destroy(gameObject);
             }
             else
             {
                 Debug.Log($"Enemy Health Script is missing from the enemy with tag {collision.gameObject.tag}");
             }
         }
+        // todo: write sound fx code/ logic here ..
     }
 }

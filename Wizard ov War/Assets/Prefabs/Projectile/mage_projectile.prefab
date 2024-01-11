@@ -268,7 +268,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _projectileRigidBody: {fileID: -4584539320411403030}
-  _projectileLaunchForce: 100
-  _destroyAfterSeconds: 5
+  _projectileLaunchForce: 500
+  _destroyAfterSeconds: 2
   _damagePoint: 10
   _isPlayerTarget: 1
+  _collisionEffect: {fileID: 3294122625917423310, guid: acb9965312f6a91428e612f2954c0dc4,
+    type: 3}
