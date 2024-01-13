@@ -296,5 +296,6 @@ MonoBehaviour:
   _destroyAfterSeconds: 0.5
   _damagePoint: 10
   _isPlayerTarget: 0
-  _collisionEffect: {fileID: 3294122625917423310, guid: acb9965312f6a91428e612f2954c0dc4,
+  _isHarmless: 0
+  _collisionEffect: {fileID: 7958899793411038360, guid: 9d3555ba5a3164349b78c438998c7ba4,
     type: 3}

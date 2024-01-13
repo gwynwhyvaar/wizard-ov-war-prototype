@@ -6,6 +6,8 @@ TagManager:
   tags:
   - mage
   - Ground
+  - main-menu-canvas
+  - game-over-canvas
   layers:
   - Default
   - TransparentFX

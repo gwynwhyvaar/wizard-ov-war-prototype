@@ -5,22 +5,19 @@ public class ProjectileScript : MonoBehaviour
     [SerializeField] private GameObject _projectilePrefab;
     [SerializeField] private Transform[] _spawnPoints;
     [SerializeField] private AudioClip _shootAudioClip;
-    private AudioSource _audioSource;
-    private void Start()
-    {
-        _audioSource = GetComponent<AudioSource>();
-    }
+    [SerializeField] private float _fireRate;
+    private float _lastTimeFired;
     // Update is called once per frame
-    void Update()
+    void FixedUpdate()
     {
-        if (Input.GetMouseButton(0))
+        if (gameObject == null) return;
+        if (Input.GetMouseButton(0) && Time.time >= _lastTimeFired + (1 / _fireRate))
         {
             foreach (var spawnPoint in _spawnPoints)
             {
                 Instantiate(_projectilePrefab, spawnPoint.position, transform.rotation);
-                // toto: play sound fx
-                _audioSource.PlayOneShot(_shootAudioClip, 0.5f);
             }
+            _lastTimeFired = Time.time;
         }
     }
 }

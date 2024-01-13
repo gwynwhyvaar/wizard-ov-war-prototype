@@ -8,6 +8,8 @@ public class CharacterMovement : MonoBehaviour
     [Range(10, 100)][SerializeField] float _movementSpeed = 10.0f;
     [Range(10, 100)][SerializeField] float _dashSpeed = 10.0f;
     [Range(10, 100)][SerializeField] float _dashTime = 1.0f;
+    // todo: add a gameobject for the dash particle here ...
+    [SerializeField] ParticleSystem _dustParticle;
 
     const string HORIZONTAL_AXIS_BUTTON_NAME = "Horizontal";
     const string VERTICAL_AXIS_BUTTON_NAME = "Vertical";
@@ -30,6 +32,7 @@ public class CharacterMovement : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.LeftShift))
         {
+            CreateDust();
             StartCoroutine(DashCoroutine());
         }
     }
@@ -41,5 +44,9 @@ public class CharacterMovement : MonoBehaviour
             transform.Translate(transform.forward * _dashSpeed * Time.deltaTime);
             yield return null;
         }
+    }
+    void CreateDust()
+    {
+        _dustParticle.Play();
     }
 }

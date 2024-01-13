@@ -7,6 +7,7 @@ public class ProjectileShootScript : MonoBehaviour
     [SerializeField] float _destroyAfterSeconds = 5f;
     [SerializeField, Range(10, 100)] float _damagePoint = 10.0f;
     [SerializeField] bool _isPlayerTarget, _isHarmless;
+    [SerializeField] GameObject _collisionEffect;
 
     const string ENEMY_TAG_NAME = "mage";
     const string PLAYER_TAG_NAME = "Player";
@@ -43,6 +44,6 @@ public class ProjectileShootScript : MonoBehaviour
                 Debug.Log($"Enemy Health Script is missing from the enemy with tag {collision.gameObject.tag}");
             }
         }
-        // todo: write sound fx code/ logic here ..
+        Instantiate(_collisionEffect, transform.position, Quaternion.identity);
     }
 }
