@@ -15,18 +15,18 @@ RenderSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 9
   m_Fog: 0
-  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
-  m_FogMode: 3
+  m_FogColor: {r: 0.46364364, g: 0.5155684, b: 0.6509434, a: 0.39215687}
+  m_FogMode: 1
   m_FogDensity: 0.01
-  m_LinearFogStart: 0
-  m_LinearFogEnd: 300
-  m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
+  m_LinearFogStart: 250
+  m_LinearFogEnd: 500
+  m_AmbientSkyColor: {r: 0.8584906, g: 0.51692545, b: 0.46569067, a: 1}
   m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
   m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
   m_AmbientIntensity: 1
   m_AmbientMode: 0
   m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
-  m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
+  m_SkyboxMaterial: {fileID: 2100000, guid: 8726eced9a2408f46b22624246558596, type: 2}
   m_HaloStrength: 0.5
   m_FlareStrength: 1
   m_FlareFadeSpeed: 3
@@ -38,7 +38,7 @@ RenderSettings:
   m_ReflectionIntensity: 1
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 0}
-  m_IndirectSpecularColor: {r: 0.18028378, g: 0.22571412, b: 0.30692285, a: 1}
+  m_IndirectSpecularColor: {r: 0.682343, g: 0.45363024, b: 0.43263268, a: 1}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -98,7 +98,8 @@ LightmapSettings:
     m_TrainingDataDestination: TrainingData
     m_LightProbeSampleCountMultiplier: 4
   m_LightingDataAsset: {fileID: 0}
-  m_LightingSettings: {fileID: 0}
+  m_LightingSettings: {fileID: 4890085278179872738, guid: 51fb5ebe5ae810c42bd262f55d183a26,
+    type: 2}
 --- !u!196 &4
 NavMeshSettings:
   serializedVersion: 2
@@ -2082,7 +2083,7 @@ Transform:
   m_GameObject: {fileID: 201476991}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -4.5, y: 16.3, z: 16.7}
+  m_LocalPosition: {x: 24.7, y: 13.9, z: -26.1}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3104,8 +3105,8 @@ Light:
   serializedVersion: 10
   m_Type: 1
   m_Shape: 0
-  m_Color: {r: 1, g: 0.95686275, b: 0.8392157, a: 1}
-  m_Intensity: 1
+  m_Color: {r: 1, g: 0.85537565, b: 0.5613208, a: 1}
+  m_Intensity: 1.2
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -3114,7 +3115,7 @@ Light:
     m_Type: 2
     m_Resolution: -1
     m_CustomResolution: -1
-    m_Strength: 1
+    m_Strength: 0.9
     m_Bias: 0.05
     m_NormalBias: 0.4
     m_NearPlane: 0.2
@@ -3163,13 +3164,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 381810084}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.40821788, y: -0.23456968, z: 0.10938163, w: 0.8754261}
+  m_LocalRotation: {x: 0.14170545, y: -0.840745, z: 0.26427948, w: 0.45080358}
   m_LocalPosition: {x: 164, y: 393, z: -284}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 50, y: -30, z: 0}
+  m_LocalEulerAnglesHint: {x: 34.9, y: -123.6, z: 0}
 --- !u!114 &381810087
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6119,7 +6120,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 842146349}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
@@ -11520,13 +11521,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1560396174}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.42385596, y: -0.0022292996, z: 0.0009595874, w: -0.90572643}
-  m_LocalPosition: {x: -4, y: 456, z: -261}
+  m_LocalRotation: {x: -0.35307235, y: -0.0022963872, z: 0.0007856119, w: -0.9355929}
+  m_LocalPosition: {x: -6, y: 552, z: -400}
   m_LocalScale: {x: 1.1377709, y: 1.1377709, z: 1.1377709}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 657236983}
-  m_LocalEulerAnglesHint: {x: 50.157, y: 0.288, z: 0.014}
+  m_LocalEulerAnglesHint: {x: 41.351, y: 0.286, z: 0.012}
 --- !u!114 &1560396178
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11892,6 +11893,21 @@ PrefabInstance:
         type: 3}
       propertyPath: m_TagString
       value: Player
+      objectReference: {fileID: 0}
+    - target: {fileID: 6351990776452691280, guid: 10c721860b40c4c4287eb3cef7a18ede,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 29
+      objectReference: {fileID: 0}
+    - target: {fileID: 6351990776452691280, guid: 10c721860b40c4c4287eb3cef7a18ede,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 17.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6351990776452691280, guid: 10c721860b40c4c4287eb3cef7a18ede,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 37.4
       objectReference: {fileID: 0}
     - target: {fileID: 6798150430427609098, guid: 10c721860b40c4c4287eb3cef7a18ede,
         type: 3}
@@ -12981,8 +12997,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4283043317
-  m_fontColor: {r: 0.9622642, g: 0.049928807, b: 0.28865188, a: 1}
+    rgba: 4291029740
+  m_fontColor: {r: 0.9245283, g: 0.91698503, b: 0.763172, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:

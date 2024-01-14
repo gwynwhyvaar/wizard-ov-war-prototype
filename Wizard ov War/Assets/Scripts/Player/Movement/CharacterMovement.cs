@@ -30,7 +30,7 @@ public class CharacterMovement : MonoBehaviour
     }
     void Dash()
     {
-        if (Input.GetKeyDown(KeyCode.LeftShift) && PauseControl.IsGamePaused)
+        if (Input.GetKeyDown(KeyCode.LeftShift) && !PauseControl.IsGamePaused)
         {
             CreateDust();
             StartCoroutine(DashCoroutine());
