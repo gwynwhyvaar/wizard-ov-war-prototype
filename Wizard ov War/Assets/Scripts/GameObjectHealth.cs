@@ -37,10 +37,8 @@ public class GameObjectHealth : MonoBehaviour
         _healthPoints -= damage;
         if (_hpTextMesh != null)
         {
-            /*Debug.Log($"Health text Format: {_healthtextFormat}");
-            Debug.Log($"Player current health: {_healthPoints}");*/
+            // update the HP text display on the game object
             _hpTextMesh.text = _healthtextFormat.Replace("%_healthPoints%", _health.ToString()).Replace("%_newHealthPoints%", _healthPoints.ToString());
-            // Debug.Log($"HP Text {_hpTextMesh.text}");
         }
         else
         {
@@ -63,7 +61,20 @@ public class GameObjectHealth : MonoBehaviour
     }
     IEnumerator DestroyVFX()
     {
+        const string methodName = "DestroyVFX()";
         yield return new WaitForSeconds(3.94f);
         Instantiate(_destroyEffect, transform.position, Quaternion.identity);
+        // get the scene object
+        GameObject levelGameObject = GameObject.FindGameObjectWithTag("Level");
+        if (levelGameObject != null)
+        {
+            ScenarioManager scenarioManager = levelGameObject.transform.GetComponent<ScenarioManager>();
+            if (scenarioManager != null)
+            {
+                Debug.Log($"{methodName}:: calling to Remove {gameObject.name} using RemoveEnemy() method of Scenario Manager");
+                // remove element ..
+                scenarioManager.RemoveEnemy(gameObject.name);
+            }
+        }
     }
 }

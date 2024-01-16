@@ -15,6 +15,9 @@ EditorBuildSettings:
     path: Assets/Scenes/Arena_one.unity
     guid: 51df5183d8784704281e857e86ec4a60
   - enabled: 1
+    path: Assets/Scenes/EndGameScene.unity
+    guid: f813e20c23df18e4f9466d3041381557
+  - enabled: 1
     path: Assets/Scenes/GameOverScene.unity
     guid: e8babc85232de9b428f75c5b4aadd8b2
   m_configObjects: {}

@@ -17,7 +17,7 @@ public class StartScript : MonoBehaviour
                 // go back to the level one ..
                 if (gameObject.tag.Equals(MAIN_MENU_CANVAS_TAG))
                 {
-                    SceneManager.LoadScene("ArenaLevel");
+                    SceneManager.LoadScene("ArenaLevel_01");
                 }
                 // go back to the main menu ..
                 if (gameObject.tag.Equals(YOU_DIED_CANVAS_TAG))

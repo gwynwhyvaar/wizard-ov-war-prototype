@@ -37,6 +37,7 @@ public class ProjectileShootScript : MonoBehaviour
             if (gameObjectHealth != null)
             {
                 gameObjectHealth.Damage(_damagePoint);
+                // destroy the projectile prefab ..
                 Destroy(gameObject);
             }
             else
