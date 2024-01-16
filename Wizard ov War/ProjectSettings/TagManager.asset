@@ -8,6 +8,7 @@ TagManager:
   - Ground
   - main-menu-canvas
   - game-over-canvas
+  - Level
   layers:
   - Default
   - TransparentFX
