@@ -1,11 +1,6 @@
 using System.Collections.Generic;
 using System.Linq;
 
-/*
- * ScenarioManager.cs
- * ==================
- * This class should be placed in a 'Level' gameobject in any unity scene, it basically handles game scenarios and acts a very lightweight /if minimal level manager.
- */
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -47,6 +42,7 @@ public class ScenarioManager : MonoBehaviour
             {
                 if (_mustWinLevelGameObject == null)
                 {
+                    Debug.Log($"{methodName}:: Going to the Next Scene/ Level {_nextLevelName}");
                     // go to the next scene ..
                     SceneManager.LoadScene(_nextLevelName);
                 }
@@ -70,6 +66,8 @@ public class ScenarioManager : MonoBehaviour
     }
     public void DeleteGameObject(string name)
     {
+        const string methodName = "DeleteGameObject()";
+        Debug.Log($"{methodName}:: removing game object {name}");
         if (_mustWinLevelGameObject != null && _mustWinLevelGameObject.name.Equals(name))
         {
             // set it to null

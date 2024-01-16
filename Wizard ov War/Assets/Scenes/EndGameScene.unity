@@ -1348,7 +1348,7 @@ GameObject:
   - component: {fileID: 1608338560}
   m_Layer: 5
   m_Name: Canvas
-  m_TagString: main-menu-canvas
+  m_TagString: end-menu-canvas
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

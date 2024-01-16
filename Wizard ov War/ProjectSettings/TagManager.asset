@@ -9,6 +9,7 @@ TagManager:
   - main-menu-canvas
   - game-over-canvas
   - Level
+  - end-menu-canvas
   layers:
   - Default
   - TransparentFX
