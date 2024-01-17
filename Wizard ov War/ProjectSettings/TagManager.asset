@@ -10,6 +10,7 @@ TagManager:
   - game-over-canvas
   - Level
   - end-menu-canvas
+  - Health-Pack
   layers:
   - Default
   - TransparentFX

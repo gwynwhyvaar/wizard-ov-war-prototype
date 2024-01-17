@@ -302,7 +302,7 @@ MonoBehaviour:
   _projectileRigidBody: {fileID: 7712799736096682225}
   _projectileLaunchForce: 500
   _destroyAfterSeconds: 0.5
-  _damagePoint: 10
+  _damagePoint: 100
   _isPlayerTarget: 0
   _isHarmless: 0
   _collisionEffect: {fileID: 7958899793411038360, guid: 9d3555ba5a3164349b78c438998c7ba4,

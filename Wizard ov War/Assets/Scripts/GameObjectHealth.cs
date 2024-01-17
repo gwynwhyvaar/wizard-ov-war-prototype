@@ -32,6 +32,7 @@ public class GameObjectHealth : MonoBehaviour
     }
     public bool IsDestroyed { get; private set; }
     public void Damage(float damage) => TakeDamage(damage);
+    public void AddLifePoint(float lifePoint) => GiveLife(lifePoint);
     private void TakeDamage(float damage)
     {
         _healthPoints -= damage;
@@ -57,6 +58,19 @@ public class GameObjectHealth : MonoBehaviour
                 IsDestroyed = true;
                 Destroy(gameObject, 5f);
             }
+        }
+    }
+    private void GiveLife(float life)
+    {
+        _healthPoints += life;
+        if (_hpTextMesh != null)
+        {
+            // update the HP text display on the game object
+            _hpTextMesh.text = _healthtextFormat.Replace("%_healthPoints%", _health.ToString()).Replace("%_newHealthPoints%", _healthPoints.ToString());
+        }
+        else
+        {
+            Debug.Log(">>>> NO Textmesh assigned to this Game object! <<<<");
         }
     }
     IEnumerator DestroyVFX()
