@@ -1,5 +1,4 @@
 using System.Collections.Generic;
-using System.Linq;
 
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -26,7 +25,7 @@ public class ScenarioManager : MonoBehaviour
         const string methodName = "ScenarioManager.Update()";
         if (_enemies != null)
         {
-            Debug.Log($"{methodName}:: Win Enemy Count:{_winEnemyCount}, Total Enemies:{_enemies.Count}");
+            Debug.Log($"{methodName}:: Win Enemy Count:{_winEnemyCount}, Total Enemies:{_enemies.Count}, Current Kill count: {_enemyKillCount}");
             /*
              * Scenarios to move to next level
              * 1. Must Win Level By Enemy count. 
@@ -53,16 +52,7 @@ public class ScenarioManager : MonoBehaviour
     {
         const string methodName = "RemoveEnemy()";
         Debug.Log($"{methodName}:: Attempting to remove: {enemyName}");
-        if (_enemies != null)
-        {
-            var enemy = _enemies.FirstOrDefault(x => x.name.Equals(enemyName));
-            if (enemy != null)
-            {
-                Debug.Log($"{methodName}:: removing enemy: {enemyName}");
-                _enemies.Remove(enemy);
-                _enemyKillCount++;
-            }
-        }
+        _enemyKillCount++;
     }
     public void DeleteGameObject(string name)
     {

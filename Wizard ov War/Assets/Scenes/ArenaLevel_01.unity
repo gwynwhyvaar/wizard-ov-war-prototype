@@ -474,7 +474,7 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 764bfbd840441804e879225113f59cef,
         type: 3}
       propertyPath: m_TagString
-      value: mage
+      value: Enemy
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -13087,7 +13087,7 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 764bfbd840441804e879225113f59cef,
         type: 3}
       propertyPath: m_TagString
-      value: mage
+      value: Enemy
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -16130,7 +16130,7 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 764bfbd840441804e879225113f59cef,
         type: 3}
       propertyPath: m_TagString
-      value: mage
+      value: Enemy
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -21929,7 +21929,7 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 764bfbd840441804e879225113f59cef,
         type: 3}
       propertyPath: m_TagString
-      value: mage
+      value: Enemy
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -24208,7 +24208,8 @@ ParticleSystemRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: ae376b40b64d7b8439c2b5c4662a6d86, type: 2}
+  - {fileID: 2100000, guid: c36339779c624d34da37274fab48a81c, type: 2}
+  - {fileID: 2100000, guid: e72baa3878b6bd54b9f898129ae57471, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -24270,7 +24271,7 @@ ParticleSystem:
   m_GameObject: {fileID: 657236973}
   serializedVersion: 8
   lengthInSec: 0.5
-  simulationSpeed: 2
+  simulationSpeed: 5
   stopAction: 0
   cullingMode: 0
   ringBufferMode: 0
@@ -25098,8 +25099,8 @@ ParticleSystem:
     rateOverTime:
       serializedVersion: 2
       minMaxState: 3
-      scalar: 1
-      minScalar: 0.5
+      scalar: 3
+      minScalar: 2
       maxCurve:
         serializedVersion: 2
         m_Curve:
@@ -25151,8 +25152,8 @@ ParticleSystem:
     rateOverDistance:
       serializedVersion: 2
       minMaxState: 3
-      scalar: 1
-      minScalar: 0.5
+      scalar: 3
+      minScalar: 2
       maxCurve:
         serializedVersion: 2
         m_Curve:
@@ -28162,7 +28163,7 @@ ParticleSystem:
         m_RotationOrder: 4
     maxLights: 20
   TrailModule:
-    enabled: 0
+    enabled: 1
     mode: 0
     ratio: 1
     lifetime:
@@ -28219,11 +28220,11 @@ ParticleSystem:
         m_PostInfinity: 2
         m_RotationOrder: 4
     minVertexDistance: 0.2
-    textureMode: 0
+    textureMode: 3
     textureScale: {x: 1, y: 1}
     ribbonCount: 1
     shadowBias: 0.5
-    worldSpace: 0
+    worldSpace: 1
     dieWithParticles: 1
     sizeAffectsWidth: 1
     sizeAffectsLifetime: 0
@@ -44622,7 +44623,7 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 764bfbd840441804e879225113f59cef,
         type: 3}
       propertyPath: m_TagString
-      value: mage
+      value: Enemy
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -57242,7 +57243,7 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 764bfbd840441804e879225113f59cef,
         type: 3}
       propertyPath: m_TagString
-      value: mage
+      value: Enemy
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -57875,7 +57876,7 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 764bfbd840441804e879225113f59cef,
         type: 3}
       propertyPath: m_TagString
-      value: mage
+      value: Enemy
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -57991,7 +57992,7 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 764bfbd840441804e879225113f59cef,
         type: 3}
       propertyPath: m_TagString
-      value: mage
+      value: Enemy
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -58107,7 +58108,7 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 764bfbd840441804e879225113f59cef,
         type: 3}
       propertyPath: m_TagString
-      value: mage
+      value: Enemy
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -59355,7 +59356,7 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 764bfbd840441804e879225113f59cef,
         type: 3}
       propertyPath: m_TagString
-      value: mage
+      value: Enemy
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -59471,7 +59472,7 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 764bfbd840441804e879225113f59cef,
         type: 3}
       propertyPath: m_TagString
-      value: mage
+      value: Enemy
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -65829,7 +65830,7 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 764bfbd840441804e879225113f59cef,
         type: 3}
       propertyPath: m_TagString
-      value: mage
+      value: Enemy
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -67103,7 +67104,7 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 764bfbd840441804e879225113f59cef,
         type: 3}
       propertyPath: m_TagString
-      value: mage
+      value: Enemy
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -67937,7 +67938,7 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 764bfbd840441804e879225113f59cef,
         type: 3}
       propertyPath: m_TagString
-      value: mage
+      value: Enemy
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -68532,7 +68533,7 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 764bfbd840441804e879225113f59cef,
         type: 3}
       propertyPath: m_TagString
-      value: mage
+      value: Enemy
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -75569,7 +75570,7 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 764bfbd840441804e879225113f59cef,
         type: 3}
       propertyPath: m_TagString
-      value: mage
+      value: Enemy
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -75989,7 +75990,7 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 764bfbd840441804e879225113f59cef,
         type: 3}
       propertyPath: m_TagString
-      value: mage
+      value: Enemy
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -86910,7 +86911,7 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 764bfbd840441804e879225113f59cef,
         type: 3}
       propertyPath: m_TagString
-      value: mage
+      value: Enemy
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -93580,7 +93581,7 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 764bfbd840441804e879225113f59cef,
         type: 3}
       propertyPath: m_TagString
-      value: mage
+      value: Enemy
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -94531,7 +94532,7 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 764bfbd840441804e879225113f59cef,
         type: 3}
       propertyPath: m_TagString
-      value: mage
+      value: Enemy
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

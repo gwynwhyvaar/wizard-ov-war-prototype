@@ -11,6 +11,7 @@ TagManager:
   - Level
   - end-menu-canvas
   - Health-Pack
+  - Enemy
   layers:
   - Default
   - TransparentFX

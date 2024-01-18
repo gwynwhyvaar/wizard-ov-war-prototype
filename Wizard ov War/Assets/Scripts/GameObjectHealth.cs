@@ -33,6 +33,7 @@ public class GameObjectHealth : MonoBehaviour
     public bool IsDestroyed { get; private set; }
     public void Damage(float damage) => TakeDamage(damage);
     public void AddLifePoint(float lifePoint) => GiveLife(lifePoint);
+    public float GetHealth() => _health;
     private void TakeDamage(float damage)
     {
         _healthPoints -= damage;
@@ -54,9 +55,9 @@ public class GameObjectHealth : MonoBehaviour
             }
             else
             {
-                StartCoroutine(DestroyVFX());
                 IsDestroyed = true;
-                Destroy(gameObject, 5f);
+                StartCoroutine(DestroyVFX());
+                Destroy(gameObject, 1f);
             }
         }
     }
@@ -76,7 +77,7 @@ public class GameObjectHealth : MonoBehaviour
     IEnumerator DestroyVFX()
     {
         const string methodName = "DestroyVFX()";
-        yield return new WaitForSeconds(3.94f);
+        yield return new WaitForSeconds(0.94f);
         Instantiate(_destroyEffect, transform.position, Quaternion.identity);
         // get the scene object
         GameObject levelGameObject = GameObject.FindGameObjectWithTag("Level");

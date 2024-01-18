@@ -268,7 +268,7 @@ Rigidbody:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6777626403874609724}
   serializedVersion: 4
-  m_Mass: 10
+  m_Mass: 1
   m_Drag: 0
   m_AngularDrag: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
@@ -302,7 +302,7 @@ MonoBehaviour:
   _projectileRigidBody: {fileID: 7712799736096682225}
   _projectileLaunchForce: 500
   _destroyAfterSeconds: 0.5
-  _damagePoint: 100
+  _damagePoint: 50
   _isPlayerTarget: 0
   _isHarmless: 0
   _collisionEffect: {fileID: 7958899793411038360, guid: 9d3555ba5a3164349b78c438998c7ba4,
@@ -4208,7 +4208,7 @@ ParticleSystem:
         m_RotationOrder: 4
     maxLights: 20
   TrailModule:
-    enabled: 0
+    enabled: 1
     mode: 0
     ratio: 1
     lifetime:
@@ -5051,6 +5051,7 @@ ParticleSystemRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
+  - {fileID: 2100000, guid: d0e64e05b6816b54a919994ff447428c, type: 2}
   - {fileID: 2100000, guid: d0e64e05b6816b54a919994ff447428c, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0

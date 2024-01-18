@@ -9,7 +9,7 @@ public class ProjectileShootScript : MonoBehaviour
     [SerializeField] bool _isPlayerTarget, _isHarmless;
     [SerializeField] GameObject _collisionEffect;
 
-    const string ENEMY_TAG_NAME = "mage";
+    const string ENEMY_TAG_NAME = "Enemy";
     const string PLAYER_TAG_NAME = "Player";
     public float DamagePoint
     {
@@ -36,6 +36,7 @@ public class ProjectileShootScript : MonoBehaviour
             GameObjectHealth gameObjectHealth = collision.transform.GetComponent<GameObjectHealth>();
             if (gameObjectHealth != null)
             {
+                Debug.Log($"sending same {DamagePoint} to {collision.gameObject.name} with health point {gameObjectHealth.GetHealth()}");
                 gameObjectHealth.Damage(_damagePoint);
                 // destroy the projectile prefab ..
                 Destroy(gameObject);
