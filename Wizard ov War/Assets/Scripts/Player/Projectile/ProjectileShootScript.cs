@@ -5,7 +5,7 @@ public class ProjectileShootScript : MonoBehaviour
     [SerializeField] Rigidbody _projectileRigidBody;
     [SerializeField] float _projectileLaunchForce = 50f;
     [SerializeField] float _destroyAfterSeconds = 5f;
-    [SerializeField, Range(10, 100)] float _damagePoint = 10.0f;
+    [SerializeField, Range(10, 1000)] float _damagePoint = 10.0f;
     [SerializeField] bool _isPlayerTarget, _isHarmless;
     [SerializeField] GameObject _collisionEffect;
 
@@ -46,6 +46,9 @@ public class ProjectileShootScript : MonoBehaviour
                 Debug.Log($"Enemy Health Script is missing from the enemy with tag {collision.gameObject.tag}");
             }
         }
-        Instantiate(_collisionEffect, transform.position, Quaternion.identity);
+        if (_collisionEffect != null)
+        {
+            Instantiate(_collisionEffect, transform.position, Quaternion.identity);
+        }
     }
 }
