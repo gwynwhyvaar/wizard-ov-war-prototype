@@ -1,33 +1,33 @@
 {
-    "name": "InputManager",
+    "name": "PlayerInputs",
     "maps": [
         {
-            "name": "Player",
-            "id": "6154357a-a28a-4ee2-86fd-750ccd44c858",
+            "name": "Gameplay",
+            "id": "24daf80d-48f0-415d-bc72-dc7aa538d66c",
             "actions": [
                 {
                     "name": "Move",
                     "type": "Value",
-                    "id": "014557e4-637e-4d2c-b34f-aba577c25d99",
+                    "id": "07cc6ac3-5b65-41b3-9467-e659affe4096",
                     "expectedControlType": "Vector2",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": true
                 },
                 {
-                    "name": "MouseLook",
-                    "type": "Value",
-                    "id": "e48f65aa-a81c-4972-9dfa-b16f73f384fd",
-                    "expectedControlType": "Vector2",
+                    "name": "Jump",
+                    "type": "Button",
+                    "id": "b0048876-3c91-4536-9341-61d943e4f6b1",
+                    "expectedControlType": "Button",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": true
+                    "initialStateCheck": false
                 }
             ],
             "bindings": [
                 {
                     "name": "WASD",
-                    "id": "0cdd84c7-7062-404e-96d3-4d3751241868",
+                    "id": "ca2bee17-9950-4639-ab9f-5378930aba0b",
                     "path": "2DVector",
                     "interactions": "",
                     "processors": "",
@@ -38,8 +38,8 @@
                 },
                 {
                     "name": "up",
-                    "id": "b680ed53-b9c4-4296-aacf-3f610da4130b",
-                    "path": "<Keyboard>/#(W)",
+                    "id": "a49beaa6-41d7-4fd9-b7c5-5ba68054f91c",
+                    "path": "<Keyboard>/w",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -49,8 +49,8 @@
                 },
                 {
                     "name": "down",
-                    "id": "42b54e37-17f0-4e42-90d3-56d996155117",
-                    "path": "<Keyboard>/#(S)",
+                    "id": "1b92ad11-62b5-4718-9488-ee0567b37c27",
+                    "path": "<Keyboard>/s",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -60,8 +60,8 @@
                 },
                 {
                     "name": "left",
-                    "id": "853d197c-98f8-4625-906f-b72b072dcbf7",
-                    "path": "<Keyboard>/#(A)",
+                    "id": "571ee306-bff9-480b-9593-6c4872fd6d4a",
+                    "path": "<Keyboard>/a",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -71,8 +71,8 @@
                 },
                 {
                     "name": "right",
-                    "id": "46c5d225-d3ea-4bb6-8ffe-70305a6dbe18",
-                    "path": "<Keyboard>/#(D)",
+                    "id": "f591cb67-e16e-419a-959c-5752289cb57f",
+                    "path": "<Keyboard>/d",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -82,23 +82,12 @@
                 },
                 {
                     "name": "",
-                    "id": "0c9f87a9-c8d4-46f9-a15c-44015f7cbce2",
-                    "path": "<Gamepad>/leftStick",
+                    "id": "4a492d3f-9e73-4422-bd9c-e39d71ed9bee",
+                    "path": "<Keyboard>/space",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "Move",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "91b63db0-784d-46c9-b866-ed8f2e653cad",
-                    "path": "<Mouse>/position",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "MouseLook",
+                    "action": "Jump",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

@@ -25,7 +25,7 @@ public class ScenarioManager : MonoBehaviour
         const string methodName = "ScenarioManager.Update()";
         if (_enemies != null)
         {
-            Debug.Log($"{methodName}:: Win Enemy Count:{_winEnemyCount}, Total Enemies:{_enemies.Count}, Current Kill count: {_enemyKillCount}");
+            // Debug.Log($"{methodName}:: Win Enemy Count:{_winEnemyCount}, Total Enemies:{_enemies.Count}, Current Kill count: {_enemyKillCount}");
             /*
              * Scenarios to move to next level
              * 1. Must Win Level By Enemy count. 

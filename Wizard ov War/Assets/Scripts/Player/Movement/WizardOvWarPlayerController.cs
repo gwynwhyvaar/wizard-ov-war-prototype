@@ -1,0 +1,83 @@
+using System.Collections;
+
+using UnityEngine;
+using UnityEngine.InputSystem;
+
+[RequireComponent(typeof(CharacterController))]
+public class WizardOvWarPlayerController : MonoBehaviour
+{
+    private Vector2 _input;
+    private CharacterController _characterController;
+    private Vector3 _direction;
+
+    [SerializeField] private float _speed;
+    [SerializeField] private float _smoothTime = 0.05f;
+    [SerializeField] float _gravityMultiplier = 3.0f;
+    [SerializeField] private float _jumpPower;
+
+    [SerializeField] int _maxNumberOfJumps = 2;
+
+    private float _currentVelocity;
+    private float _velocity;
+
+    private int _numberOfJumps;
+
+    private void Awake()
+    {
+        _characterController = GetComponent<CharacterController>();
+    }
+    private void Update()
+    {
+        ApplyGravity();
+        ApplyRotation();
+        ApplyMovement();
+    }
+    public void Move(InputAction.CallbackContext context)
+    {
+        _input = context.ReadValue<Vector2>();
+        _direction = new Vector3(_input.x, 0.0f, _input.y);
+    }
+    private void ApplyRotation()
+    {
+        if (_input.sqrMagnitude == 0) return;
+
+        var targetAngle = Mathf.Atan2(_direction.x, _direction.z) * Mathf.Rad2Deg;
+        var angle = Mathf.SmoothDampAngle(transform.eulerAngles.y, targetAngle, ref _currentVelocity, _smoothTime);
+        // rotation ...
+        transform.rotation = Quaternion.Euler(0.0f, angle, 0.0f);
+    }
+    private void ApplyMovement()
+    {
+        _characterController.Move(_direction * _speed * Time.deltaTime);
+    }
+    private void ApplyGravity()
+    {
+        if (IsGrounded() && _velocity < 0.0f)
+        {
+            _velocity = -1.0f;
+        }
+        else
+        {
+            _velocity += PlayerConstants.GRAVITY * _gravityMultiplier * Time.deltaTime;
+        }
+        _direction.y = _velocity;
+    }
+    public void Jump(InputAction.CallbackContext context)
+    {
+        if (!context.started) return;
+        if (!IsGrounded() && _numberOfJumps >= _maxNumberOfJumps) return;
+        if (_numberOfJumps == 0) StartCoroutine(WaitForLanding());
+
+        _numberOfJumps++;
+        // _velocity = _jumpPower;
+        _velocity = _jumpPower / _numberOfJumps;
+    }
+    private IEnumerator WaitForLanding()
+    {
+        yield return new WaitUntil(() => !IsGrounded());
+        yield return new WaitUntil(IsGrounded);
+
+        _numberOfJumps = 0;
+    }
+    private bool IsGrounded() => _characterController.isGrounded;
+}
