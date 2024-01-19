@@ -67257,7 +67257,7 @@ PrefabInstance:
         type: 3}
       propertyPath: _secondaryProjectilePrefab
       value: 
-      objectReference: {fileID: 8886533852651398503, guid: 1ae3044233804e444a946ce6f3def359,
+      objectReference: {fileID: 6777626403874609724, guid: 6dbd7055122107048a9eb193b941d41f,
         type: 3}
     - target: {fileID: 2464660632911188225, guid: 10c721860b40c4c4287eb3cef7a18ede,
         type: 3}
