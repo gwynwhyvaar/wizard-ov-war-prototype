@@ -1,7 +1,9 @@
+using System;
 using System.Collections;
 
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 [RequireComponent(typeof(CharacterController))]
 public class WizardOvWarPlayerController : MonoBehaviour
@@ -16,6 +18,7 @@ public class WizardOvWarPlayerController : MonoBehaviour
     [SerializeField] private float _jumpPower;
 
     [SerializeField] int _maxNumberOfJumps = 2;
+    [SerializeField] private Movement _movement;
 
     private float _currentVelocity;
     private float _velocity;
@@ -48,7 +51,9 @@ public class WizardOvWarPlayerController : MonoBehaviour
     }
     private void ApplyMovement()
     {
-        _characterController.Move(_direction * _speed * Time.deltaTime);
+        var targetSpeed = _movement.IsRunning ? _movement.speed * _movement.multiplier : _movement.speed;
+        _movement.CurrentSpeed = Mathf.MoveTowards(_movement.CurrentSpeed, targetSpeed, _movement.acceleration * Time.deltaTime);
+        _characterController.Move(_direction * _movement.CurrentSpeed * Time.deltaTime);
     }
     private void ApplyGravity()
     {
@@ -61,6 +66,12 @@ public class WizardOvWarPlayerController : MonoBehaviour
             _velocity += PlayerConstants.GRAVITY * _gravityMultiplier * Time.deltaTime;
         }
         _direction.y = _velocity;
+        // check if user's position is below a certain position
+        if (transform.position.y < -900.0f)
+        {
+            // you died screen
+            SceneManager.LoadScene("GameOverScene");
+        }
     }
     public void Jump(InputAction.CallbackContext context)
     {
@@ -72,6 +83,10 @@ public class WizardOvWarPlayerController : MonoBehaviour
         // _velocity = _jumpPower;
         _velocity = _jumpPower / _numberOfJumps;
     }
+    public void Run(InputAction.CallbackContext context)
+    {
+        _movement.IsRunning = context.started || context.performed;
+    }
     private IEnumerator WaitForLanding()
     {
         yield return new WaitUntil(() => !IsGrounded());
@@ -80,4 +95,14 @@ public class WizardOvWarPlayerController : MonoBehaviour
         _numberOfJumps = 0;
     }
     private bool IsGrounded() => _characterController.isGrounded;
+}
+[Serializable]
+public struct Movement
+{
+    public float speed;
+    public float multiplier;
+    public float acceleration;
+
+    [HideInInspector] public bool IsRunning { get; set; }
+    [HideInInspector] public float CurrentSpeed { get; set; }
 }

@@ -760,6 +760,38 @@ MonoBehaviour:
         m_CallState: 2
     m_ActionId: b0048876-3c91-4536-9341-61d943e4f6b1
     m_ActionName: Gameplay/Jump[/Keyboard/space]
+  - m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 657237026}
+        m_TargetAssemblyTypeName: WizardOvWarPlayerController, Assembly-CSharp
+        m_MethodName: Move
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_ActionId: d11c931f-d5df-427a-b26a-1af55f9095d0
+    m_ActionName: Gameplay/WASD-Arrows[/Keyboard/upArrow,/Keyboard/downArrow,/Keyboard/leftArrow,/Keyboard/rightArrow]
+  - m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 657237026}
+        m_TargetAssemblyTypeName: WizardOvWarPlayerController, Assembly-CSharp
+        m_MethodName: Run
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_ActionId: b7989c58-8f2a-47c0-9745-c25be70a2742
+    m_ActionName: Gameplay/New action
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
   m_DefaultActionMap: Gameplay
@@ -29091,11 +29123,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e8177d06f5f0db84faa8cd8b5b72706e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _speed: 50
+  _speed: 90
   _smoothTime: 0.05
   _gravityMultiplier: 1
   _jumpPower: 5
   _maxNumberOfJumps: 2
+  _movement:
+    speed: 90
+    multiplier: 5
+    acceleration: 100
 --- !u!1001 &664380368
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -57870,7 +57906,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1312393098
 Transform:
   m_ObjectHideFlags: 0
