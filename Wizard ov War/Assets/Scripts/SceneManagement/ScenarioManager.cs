@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Linq;
 
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -20,6 +21,20 @@ public class ScenarioManager : MonoBehaviour
     [SerializeField] int _winEnemyCount;
 
     private int _enemyKillCount = 0;
+
+    private List<string> _enemyNames = new List<string>();
+    private string _mustWinItemName;
+    private void Awake()
+    {
+        if (_enemies != null)
+        {
+            _enemyNames = _enemies.Select(x => x.name).ToList();
+        }
+        if (_mustWinLevelGameObject != null)
+        {
+            _mustWinItemName = _mustWinLevelGameObject.name;
+        }
+    }
     private void Update()
     {
         const string methodName = "ScenarioManager.Update()";
@@ -52,13 +67,13 @@ public class ScenarioManager : MonoBehaviour
     {
         const string methodName = "RemoveEnemy()";
         Debug.Log($"{methodName}:: Attempting to remove: {enemyName}");
-        _enemyKillCount++;
+        if (_enemyNames.Contains(enemyName)) _enemyKillCount++;
     }
     public void DeleteGameObject(string name)
     {
         const string methodName = "DeleteGameObject()";
         Debug.Log($"{methodName}:: removing game object {name}");
-        if (_mustWinLevelGameObject != null && _mustWinLevelGameObject.name.Equals(name))
+        if (_mustWinLevelGameObject != null && _mustWinLevelGameObject.name.Equals(name) && _mustWinItemName.Equals(name))
         {
             // set it to null
             _mustWinLevelGameObject = null;

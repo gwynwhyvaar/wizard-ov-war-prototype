@@ -3,7 +3,32 @@ guid: c3111647edbefa146bac08cd22f93433
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: dorsal_fin_mat
+    second: {fileID: 2100000, guid: b87d9118130e48b4187f294aaab051c2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: eye_mat
+    second: {fileID: 2100000, guid: da1cddd93d868a9499787dd07e064ed9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: feather_mat
+    second: {fileID: 2100000, guid: e8271d45fd7d1fe4789ffcd1e9381d03, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: head_bottom_mat
+    second: {fileID: 2100000, guid: 9d273f458e62fb840814dc2eadfc40e3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: head_top_mat
+    second: {fileID: 2100000, guid: d0cafa2b8219a574e9781dfd074ef113, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

@@ -3,6 +3,7 @@ using UnityEngine;
 public class PickupScript : MonoBehaviour
 {
     [SerializeField] float _healthPickupPoint = 100.0f;
+    [SerializeField] bool _isPickupOnly;
 
     const string PLAYER_TAG_NAME = "Player";
 
@@ -17,7 +18,10 @@ public class PickupScript : MonoBehaviour
             GameObjectHealth gameObjectHealth = collision.transform.GetComponent<GameObjectHealth>();
             if (gameObjectHealth != null)
             {
-                gameObjectHealth.AddLifePoint(_healthPickupPoint);
+                if (_isPickupOnly)
+                {
+                    gameObjectHealth.AddLifePoint(_healthPickupPoint);
+                }
                 // destroy item (i.e. pick it up)
                 Destroy(gameObject);
             }
