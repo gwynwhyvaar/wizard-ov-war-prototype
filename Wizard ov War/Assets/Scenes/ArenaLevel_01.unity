@@ -6030,6 +6030,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _healthPickupPoint: 100
+  _isPickupOnly: 0
 --- !u!54 &49618050
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -6432,6 +6433,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _healthPickupPoint: 100
+  _isPickupOnly: 0
 --- !u!199 &77668240
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -16800,6 +16802,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _healthPickupPoint: 100
+  _isPickupOnly: 0
 --- !u!199 &481730382
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -29448,6 +29451,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _healthPickupPoint: 100
+  _isPickupOnly: 0
 --- !u!199 &675020087
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -39034,6 +39038,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _healthPickupPoint: 100
+  _isPickupOnly: 0
 --- !u!199 &1052677248
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -45661,6 +45666,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _healthPickupPoint: 100
+  _isPickupOnly: 0
 --- !u!199 &1174771473
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -51731,6 +51737,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _healthPickupPoint: 100
+  _isPickupOnly: 0
 --- !u!199 &1246075759
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -58050,7 +58057,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1312393098
 Transform:
   m_ObjectHideFlags: 0
@@ -60790,6 +60797,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _healthPickupPoint: 100
+  _isPickupOnly: 0
 --- !u!199 &1481032416
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -67029,7 +67037,7 @@ Camera:
     height: 1
   near clip plane: 0.3
   far clip plane: 1000
-  field of view: 35.13121
+  field of view: 22
   orthographic: 0
   orthographic size: 5
   m_Depth: -1
@@ -67055,13 +67063,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1560396174}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.48044395, y: 0.00000804651, z: 0.00001575101, w: 0.8770254}
-  m_LocalPosition: {x: -3, y: 437, z: -327}
+  m_LocalRotation: {x: 0.35704076, y: 0.0000058356186, z: 0.000016696893, w: 0.9340888}
+  m_LocalPosition: {x: -3, y: 528, z: -587}
   m_LocalScale: {x: 0.63757, y: 0.63757014, z: 0.63757026}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 57.429, y: 0.003, z: 0.004}
+  m_LocalEulerAnglesHint: {x: 41.837, y: 0.002, z: 0.003}
 --- !u!114 &1560396178
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -69265,6 +69273,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _healthPickupPoint: 100
+  _isPickupOnly: 0
 --- !u!199 &1659666752
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -76469,6 +76478,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _healthPickupPoint: 100
+  _isPickupOnly: 0
 --- !u!199 &1860245848
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -81386,6 +81396,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _healthPickupPoint: 100
+  _isPickupOnly: 0
 --- !u!199 &1861639662
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -87863,6 +87874,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _healthPickupPoint: 100
+  _isPickupOnly: 0
 --- !u!199 &1923372414
 ParticleSystemRenderer:
   serializedVersion: 6
