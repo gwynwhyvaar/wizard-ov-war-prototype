@@ -57368,7 +57368,7 @@ MonoBehaviour:
   _levelName: ArenaLevel_01
   _nextLevelName: ArenaLevel_02
   _levelDescription: Level 1
-  _levelObjectDescription: Kill all Enemies!
+  _levelObjectDescription: Defeat all black Mages!
   _mustWinByCollectGameObject: 0
   _mustWinByEnemyCount: 1
   _winEnemyCount: 20
@@ -58057,7 +58057,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1312393098
 Transform:
   m_ObjectHideFlags: 0
@@ -68138,8 +68138,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 15
-  m_fontSizeBase: 15
+  m_fontSize: 25
+  m_fontSizeBase: 25
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18

@@ -5939,6 +5939,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _healthPickupPoint: 100
+  _isPickupOnly: 0
 --- !u!54 &49618050
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -6341,6 +6342,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _healthPickupPoint: 100
+  _isPickupOnly: 0
 --- !u!199 &77668240
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -16036,6 +16038,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _healthPickupPoint: 100
+  _isPickupOnly: 0
 --- !u!199 &481730382
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -28447,6 +28450,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _healthPickupPoint: 100
+  _isPickupOnly: 0
 --- !u!199 &675020087
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -38296,6 +38300,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _healthPickupPoint: 100
+  _isPickupOnly: 0
 --- !u!199 &1052677248
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -44468,6 +44473,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _healthPickupPoint: 100
+  _isPickupOnly: 0
 --- !u!199 &1174771473
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -50350,6 +50356,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _healthPickupPoint: 100
+  _isPickupOnly: 0
 --- !u!199 &1246075759
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -55875,7 +55882,7 @@ MonoBehaviour:
   _levelName: ArenaLevel_02
   _nextLevelName: ArenaLevel_03
   _levelDescription: Level 2
-  _levelObjectDescription: Destroy all Totem stones
+  _levelObjectDescription: Destroy all Totem Orbs
   _mustWinByCollectGameObject: 0
   _mustWinByEnemyCount: 1
   _winEnemyCount: 4
@@ -58732,6 +58739,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _healthPickupPoint: 100
+  _isPickupOnly: 0
 --- !u!199 &1481032416
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -64720,7 +64728,7 @@ Camera:
     height: 1
   near clip plane: 0.3
   far clip plane: 1000
-  field of view: 35.13121
+  field of view: 22
   orthographic: 0
   orthographic size: 5
   m_Depth: -1
@@ -64746,8 +64754,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1560396174}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.48044395, y: 0.00000804651, z: 0.00001575101, w: 0.8770254}
-  m_LocalPosition: {x: -3, y: 437, z: -327}
+  m_LocalRotation: {x: 0.35704076, y: 0.00000583562, z: 0.000016696893, w: 0.9340888}
+  m_LocalPosition: {x: -3, y: 528, z: -587}
   m_LocalScale: {x: 0.63757, y: 0.63757014, z: 0.63757026}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -65601,8 +65609,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 15
-  m_fontSizeBase: 15
+  m_fontSize: 25
+  m_fontSizeBase: 25
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -66491,6 +66499,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _healthPickupPoint: 100
+  _isPickupOnly: 0
 --- !u!199 &1659666752
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -73747,6 +73756,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _healthPickupPoint: 100
+  _isPickupOnly: 0
 --- !u!199 &1860245848
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -78633,6 +78643,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _healthPickupPoint: 100
+  _isPickupOnly: 0
 --- !u!199 &1861639662
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -84689,6 +84700,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _healthPickupPoint: 100
+  _isPickupOnly: 0
 --- !u!199 &1923372414
 ParticleSystemRenderer:
   serializedVersion: 6

@@ -59580,7 +59580,7 @@ Camera:
     height: 1
   near clip plane: 0.3
   far clip plane: 1000
-  field of view: 35.13121
+  field of view: 22
   orthographic: 0
   orthographic size: 5
   m_Depth: -1
@@ -59606,8 +59606,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1560396174}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.48044395, y: 0.00000804651, z: 0.00001575101, w: 0.8770254}
-  m_LocalPosition: {x: -3, y: 437, z: -327}
+  m_LocalRotation: {x: 0.35704076, y: 0.00000583562, z: 0.000016696893, w: 0.9340888}
+  m_LocalPosition: {x: -3, y: 528, z: -587}
   m_LocalScale: {x: 0.63757, y: 0.63757014, z: 0.63757026}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -60388,8 +60388,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 15
-  m_fontSizeBase: 15
+  m_fontSize: 25
+  m_fontSizeBase: 25
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
