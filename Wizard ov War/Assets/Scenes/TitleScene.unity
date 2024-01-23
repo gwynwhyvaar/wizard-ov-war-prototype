@@ -941,7 +941,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Press [SPACE] button to begin
+  m_text: 'Press [SPACE] button to begin.
+
+
+    Press [Q] button to exit.'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2d731b8a677101d47bad1f592b1f96aa, type: 2}
   m_sharedMaterial: {fileID: 5321368399727704829, guid: 2d731b8a677101d47bad1f592b1f96aa,
