@@ -46,11 +46,14 @@ public class ScenarioManager : MonoBehaviour
              * 1. Must Win Level By Enemy count. 
              * 2. Must win level by Collecting Game object.
              */
-            if (_winEnemyCount == _enemyKillCount && _mustWinByEnemyCount && !_mustWinByCollectGameObject)
+            if (_mustWinByEnemyCount && !_mustWinByCollectGameObject)
             {
-                Debug.Log($"{methodName}:: Going to the Next Scene/ Level {_nextLevelName}");
-                // go to the next scene ..
-                SceneManager.LoadScene(_nextLevelName);
+                if (CountEnemies() == 0 || _winEnemyCount == _enemyKillCount)
+                {
+                    Debug.Log($"{methodName}:: Going to the Next Scene/ Level {_nextLevelName}");
+                    // go to the next scene ..
+                    SceneManager.LoadScene(_nextLevelName);
+                }
             }
             if (_mustWinByCollectGameObject && !_mustWinByEnemyCount)
             {
@@ -81,4 +84,17 @@ public class ScenarioManager : MonoBehaviour
     }
     public string GetLevelName() => _levelDescription;
     public string GetLevelObjective() => _levelObjectDescription;
+    int CountEnemies()
+    {
+        int enemyCount = 0;
+        if (_enemies != null)
+        {
+            foreach (var enemy in _enemies)
+            {
+                if (enemy != null) enemyCount++;
+            }
+        }
+        Debug.Log($"Enemy count is {enemyCount}");
+        return enemyCount;
+    }
 }
