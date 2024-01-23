@@ -24,9 +24,9 @@ Play through Four levels of shmup action as a young wizard defeating all enemies
 
 | Level        | Objectives       | level Description
 |----------- | ---------------- | ------------------
-| Level 1     | Defeat all ***Black*** ***mages*** | Defeat a total of total of 20 enemy count
+| Level 1     | Defeat all ***Black*** ***mages*** | Defeat a total of total of 4 enemy count
 | Level 2     | Collect all ***totem Orbs*** | A total of four ***totem Orbs*** to collect
-| Level 3-1  | Defeat all ***Acolytes*** |  total of 10 ***Acolytes*** to defeat.
+| Level 3-1  | Defeat all ***Acolytes*** |  total of 4 ***Acolytes*** to defeat.
 | Level 3-2  | Defeat one boss |  total of one ***Eldritch*** ***Arch-mage*** to defeat.
 | Level 4  | collect one ***Book*** ***of*** ***knowledge*** |  one item to claim to beat the game.
 
