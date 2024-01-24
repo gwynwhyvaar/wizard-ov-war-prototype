@@ -72,6 +72,9 @@ Play through Four levels of shmup action as a young wizard defeating all enemies
 1. Explosion fx: Sound Effect by <a href="https://pixabay.com/users/aiko_changing-30278997/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=183845">Aiko Matsuda</a> from <a href="https://pixabay.com/sound-effects//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=183845">Pixabay</a>
 1. Shooting fx: Sound Effect by <a href="https://pixabay.com/users/studiokolomna-2073170/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=118248">Denis Maksimov</a> from <a href="https://pixabay.com/sound-effects//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=118248">Pixabay</a>
 
+### Fonts
+1. In-game font: <a href="https://github.com/NDISCOVER/Cinzel/tree/master">CINZEL Google font</a> 
+
 ### Audio tool used for editing and recording
 
 1. [Audacity](https://www.audacityteam.org/ "Audacity -audio editing and recording app!") 
