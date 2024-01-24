@@ -1,5 +1,10 @@
 # Wizard ov War: The book of Knowlege
 
+### Requirements
+- Unity Editor: v2022.3.14f1
+- Target OS: Windows 10/ 11
+- Project Space: 2GB
+
 ## Introduction
 
 Wizard ov War: The book of Knowlege is a top down fast-paced twin stick shmup action game. The visuals bright and colourful and a unique dungeon synth audio takes the player back to a period and age of magic.
