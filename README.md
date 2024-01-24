@@ -35,13 +35,13 @@ Play through Four levels of shmup action as a young wizard defeating all enemies
 
 | Name           | Tag       | Hp | Reference Image
 |--------------- | ---------------- | ------------------|------
-| **Black mage** | Enemy | 100 | ![black mage](Images\black_mage.png "Black Mage")
-| **totem Orbs** | Enemy |200 | ![Totem orb](Images\totem_orb.png "Totem Orb")
-| **Acolyte**  | Enemy |300 | ![Acolytes](Images\acolyte_one.png "acolyte")
-| **Eldritch Arch-mage** | Enemy | ??? | ![Eldritch arch -mage](Images\eldritch_arch_mage.png "Eldritch arch mage")
-| **Grimoire -book of knowlege** | Game-Item | NA | ![Grimoire](Images\book_ov_knowlege.png "Grimoire")
-| **Life scroll**  | Health-Item | 100+ | ![scroll of life](Images\life_scroll.png "life scroll")
-| **Wizard ov War**| Player| 2000 | ![Wizard ov War](Images\wizard_ov_war.png "Wizard ov War")
+| **Black mage** | Enemy | 100 | ![black mage](./Images/black_mage.png "Black Mage")
+| **totem Orbs** | Enemy |200 | ![Totem orb](./Images/Totem_Orb.png "Totem Orb")
+| **Acolyte**  | Enemy |300 | ![Acolytes](./Images/acolyte_one.png "acolyte")
+| **Eldritch Arch-mage** | Enemy | ??? | ![Eldritch arch -mage](./Images/eldritch_arch_mage.png "Eldritch arch mage")
+| **Grimoire -book of knowlege** | Game-Item | NA | ![Grimoire](./Images/book_ov_knowlege.png "Grimoire")
+| **Life scroll**  | Health-Item | 100+ | ![scroll of life](./Images/Life_Scroll.png "life scroll")
+| **Wizard ov War**| Player| 2000 | ![Wizard ov War](./Images/Wizard_ov_war.png "Wizard ov War")
 
 ### Player Key binding details
 | Action        | Key       |  |
