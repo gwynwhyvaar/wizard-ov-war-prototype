@@ -1,0 +1,4 @@
+repository "wizard-ov-war-prototype@aayoks@cloud"
+  path "/"
+    br "/main"
+    co "/main"
