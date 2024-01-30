@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" modified="2024-01-30T13:22:24.382Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Edg/120.0.0.0" etag="CtQRTzmMY7cJm43cPu9t" version="23.0.2" type="github">
+<mxfile host="app.diagrams.net" modified="2024-01-30T14:26:58.930Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Edg/120.0.0.0" etag="Is8CRiNLDeDTKj7h_UMO" version="23.0.2" type="github">
   <diagram name="Page-1" id="q3K5VYzOHpZirdh2A3V9">
     <mxGraphModel dx="1379" dy="831" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
@@ -125,6 +125,15 @@
         </mxCell>
         <mxCell id="6KEPIwF0waiSVqJKhYWC-26" value="Light the shrine" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0bf4e4;shadow=1;" vertex="1" parent="1">
           <mxGeometry x="220" y="1282" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-29" value="&lt;i&gt;Player&lt;/i&gt; lights two&amp;nbsp;&lt;br&gt;more&lt;br&gt;&lt;i&gt;&lt;b&gt;&lt;u&gt;Obelisks&lt;/u&gt;&lt;/b&gt;&lt;/i&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="223" y="1350" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.438;entryY=-0.083;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="6KEPIwF0waiSVqJKhYWC-26" target="6KEPIwF0waiSVqJKhYWC-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-31" value="&lt;i&gt;Player walks discovers&lt;br&gt;&lt;/i&gt;&lt;b&gt;&lt;u&gt;Scroll&lt;/u&gt;&lt;/b&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="223" y="1570" width="130" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
