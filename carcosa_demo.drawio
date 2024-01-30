@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" modified="2024-01-30T13:21:01.631Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Edg/120.0.0.0" etag="X1-LovOPA69ev4XMNOzp" version="23.0.2" type="github">
+<mxfile host="app.diagrams.net" modified="2024-01-30T13:22:24.382Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Edg/120.0.0.0" etag="CtQRTzmMY7cJm43cPu9t" version="23.0.2" type="github">
   <diagram name="Page-1" id="q3K5VYzOHpZirdh2A3V9">
     <mxGraphModel dx="1379" dy="831" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
@@ -80,7 +80,7 @@
         <mxCell id="6KEPIwF0waiSVqJKhYWC-5" value="&quot;The Obsidian monolith gleams in the sun...what sun? You can make out some inscriptions on the stone..&quot;" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=2;align=left;fillColor=#f4f5c7;shadow=1;" vertex="1" parent="1">
           <mxGeometry x="330" y="820" width="155" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="6KEPIwF0waiSVqJKhYWC-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="6KEPIwF0waiSVqJKhYWC-10" target="6KEPIwF0waiSVqJKhYWC-13">
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;shadow=1;" edge="1" parent="1" source="6KEPIwF0waiSVqJKhYWC-10" target="6KEPIwF0waiSVqJKhYWC-13">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="6KEPIwF0waiSVqJKhYWC-10" value="- Read Inscriptions" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;shadow=1;" vertex="1" parent="1">
@@ -89,7 +89,7 @@
         <mxCell id="6KEPIwF0waiSVqJKhYWC-13" value="&quot;Closer inspection shows they are not writings but pictographs...hooded beings in front of gates...temples. At the bottom of the monolith, you see..&quot;" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=2;align=left;fillColor=#f4f5c7;shadow=1;" vertex="1" parent="1">
           <mxGeometry x="330" y="960" width="155" height="90" as="geometry" />
         </mxCell>
-        <mxCell id="6KEPIwF0waiSVqJKhYWC-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="6KEPIwF0waiSVqJKhYWC-15" target="6KEPIwF0waiSVqJKhYWC-16">
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;shadow=1;" edge="1" parent="1" source="6KEPIwF0waiSVqJKhYWC-15" target="6KEPIwF0waiSVqJKhYWC-16">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="6KEPIwF0waiSVqJKhYWC-15" value="- Look at the scene at the bottom" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;shadow=1;" vertex="1" parent="1">
@@ -104,26 +104,26 @@
         <mxCell id="6KEPIwF0waiSVqJKhYWC-17" value="- Light the shrine&lt;br&gt;- Do nothing" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;shadow=1;" vertex="1" parent="1">
           <mxGeometry x="350" y="1187" width="120" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="6KEPIwF0waiSVqJKhYWC-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="6KEPIwF0waiSVqJKhYWC-20" target="6KEPIwF0waiSVqJKhYWC-22">
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;shadow=1;" edge="1" parent="1" source="6KEPIwF0waiSVqJKhYWC-20" target="6KEPIwF0waiSVqJKhYWC-22">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="6KEPIwF0waiSVqJKhYWC-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="6KEPIwF0waiSVqJKhYWC-20" target="6KEPIwF0waiSVqJKhYWC-26">
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.25;entryDx=0;entryDy=0;shadow=1;" edge="1" parent="1" source="6KEPIwF0waiSVqJKhYWC-20" target="6KEPIwF0waiSVqJKhYWC-26">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="6KEPIwF0waiSVqJKhYWC-20" value="" style="rhombus;whiteSpace=wrap;html=1;fillColor=#d80073;fontColor=#ffffff;strokeColor=#A50040;" vertex="1" parent="1">
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-20" value="" style="rhombus;whiteSpace=wrap;html=1;fillColor=#d80073;fontColor=#ffffff;strokeColor=#A50040;shadow=1;" vertex="1" parent="1">
           <mxGeometry x="369.5" y="1250" width="80" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="6KEPIwF0waiSVqJKhYWC-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="6KEPIwF0waiSVqJKhYWC-22" target="6KEPIwF0waiSVqJKhYWC-16">
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;shadow=1;" edge="1" parent="1" source="6KEPIwF0waiSVqJKhYWC-22" target="6KEPIwF0waiSVqJKhYWC-16">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="550" y="1152" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="6KEPIwF0waiSVqJKhYWC-22" value="Do nothing" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fd0808;" vertex="1" parent="1">
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-22" value="Do nothing" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fd0808;shadow=1;" vertex="1" parent="1">
           <mxGeometry x="488" y="1282" width="120" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="6KEPIwF0waiSVqJKhYWC-26" value="Light the shrine" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0bf4e4;" vertex="1" parent="1">
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-26" value="Light the shrine" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0bf4e4;shadow=1;" vertex="1" parent="1">
           <mxGeometry x="220" y="1282" width="120" height="30" as="geometry" />
         </mxCell>
       </root>
