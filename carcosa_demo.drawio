@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" modified="2024-01-30T14:45:09.081Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Edg/120.0.0.0" etag="1PHhz9SMLtjlUcBQiWCv" version="23.0.2" type="github">
+<mxfile host="app.diagrams.net" modified="2024-01-30T14:49:54.598Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Edg/120.0.0.0" etag="Cmm_rT0r_Z57dJhj4V69" version="23.0.2" type="github">
   <diagram name="Page-1" id="q3K5VYzOHpZirdh2A3V9">
     <mxGraphModel dx="1379" dy="831" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
@@ -169,11 +169,35 @@
         <mxCell id="6KEPIwF0waiSVqJKhYWC-38" value="" style="rhombus;whiteSpace=wrap;html=1;fillColor=#d80073;fontColor=#ffffff;strokeColor=#A50040;shadow=1;" vertex="1" parent="1">
           <mxGeometry x="267" y="1680" width="80" height="80" as="geometry" />
         </mxCell>
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="6KEPIwF0waiSVqJKhYWC-40" target="6KEPIwF0waiSVqJKhYWC-45">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="6KEPIwF0waiSVqJKhYWC-40" value="Investigate Altar" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0bf4e4;shadow=1;" vertex="1" parent="1">
           <mxGeometry x="210" y="1790" width="120" height="30" as="geometry" />
         </mxCell>
         <mxCell id="6KEPIwF0waiSVqJKhYWC-41" value="Leave Altar" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fd0808;shadow=1;" vertex="1" parent="1">
           <mxGeometry x="467.5" y="1790" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;shadow=1;" edge="1" parent="1" source="6KEPIwF0waiSVqJKhYWC-45" target="6KEPIwF0waiSVqJKhYWC-48">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-50" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;shadow=1;" edge="1" parent="1" source="6KEPIwF0waiSVqJKhYWC-45" target="6KEPIwF0waiSVqJKhYWC-47">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-45" value="" style="rhombus;whiteSpace=wrap;html=1;fillColor=#d80073;fontColor=#ffffff;strokeColor=#A50040;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="367" y="1830" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="6KEPIwF0waiSVqJKhYWC-47" target="6KEPIwF0waiSVqJKhYWC-52">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-47" value="Player has lit ALL shrines" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0bf4e4;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="212.5" y="1855" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-48" value="Player has not lit ALL&amp;nbsp;&lt;br&gt;shrines" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fd0808;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="470" y="1855" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-52" value="&quot;Before you, a scroll, ancient appears..hovers in the air as if held aloft by unseen hands&quot;" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=2;align=left;fillColor=#f4f5c7;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="194" y="1920" width="159" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
