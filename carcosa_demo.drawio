@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" modified="2024-01-30T10:13:36.015Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Edg/120.0.0.0" etag="l7-Q7JtFJ7Rcg7alNIoQ" version="23.0.2" type="github">
+<mxfile host="app.diagrams.net" modified="2024-01-30T10:14:03.565Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Edg/120.0.0.0" etag="_wxTxAk51JFcmAFPwp8Z" version="23.0.2" type="github">
   <diagram name="Page-1" id="q3K5VYzOHpZirdh2A3V9">
     <mxGraphModel dx="1379" dy="831" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
@@ -24,8 +24,8 @@
         <mxCell id="dO1CuzB9ofd4jLbudtM5-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;shadow=1;" parent="1" source="dO1CuzB9ofd4jLbudtM5-3" target="dO1CuzB9ofd4jLbudtM5-5" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="dO1CuzB9ofd4jLbudtM5-3" value="Game Start Menu.&lt;br&gt;- Start Game&lt;br&gt;- Exit" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;shadow=1;" parent="1" vertex="1">
-          <mxGeometry x="350" y="160" width="120" height="60" as="geometry" />
+        <mxCell id="dO1CuzB9ofd4jLbudtM5-3" value="Game Start Menu.&lt;br&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;- Start Game&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;- Exit&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;shadow=1;" parent="1" vertex="1">
+          <mxGeometry x="350" y="160" width="120" height="50" as="geometry" />
         </mxCell>
         <mxCell id="dO1CuzB9ofd4jLbudtM5-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;shadow=1;" parent="1" source="dO1CuzB9ofd4jLbudtM5-5" target="dO1CuzB9ofd4jLbudtM5-6" edge="1">
           <mxGeometry relative="1" as="geometry" />
