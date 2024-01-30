@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" modified="2024-01-30T15:23:44.211Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Edg/120.0.0.0" etag="LMgjAI3GzPHwpLkAIBaY" version="23.0.2" type="github">
+<mxfile host="app.diagrams.net" modified="2024-01-30T15:30:29.826Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Edg/120.0.0.0" etag="5yRBIqubb08N1R2moqu2" version="23.0.2" type="github">
   <diagram name="Page-1" id="q3K5VYzOHpZirdh2A3V9">
     <mxGraphModel dx="1379" dy="831" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
@@ -54,22 +54,22 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="dO1CuzB9ofd4jLbudtM5-16" value="&quot;You wake up. You find yourself alone in a grassy plane. A few trees here and there...stones and... silence&quot;" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=2;align=left;fillColor=#f4f5c7;shadow=1;" parent="1" vertex="1">
-          <mxGeometry x="332.5" y="490" width="155" height="60" as="geometry" />
+          <mxGeometry x="332.5" y="400" width="155" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-68" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;shadow=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="411.5" y="579" as="sourcePoint" />
+            <mxPoint x="408.5" y="615" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="dO1CuzB9ofd4jLbudtM5-17" value="&quot;Ahead of you, an obsidian black monolith stands...it beckons...&quot;" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=2;align=left;fillColor=#f4f5c7;shadow=1;" parent="1" vertex="1">
-          <mxGeometry x="332.5" y="592" width="155" height="58" as="geometry" />
-        </mxCell>
-        <mxCell id="6KEPIwF0waiSVqJKhYWC-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="dO1CuzB9ofd4jLbudtM5-18" target="6KEPIwF0waiSVqJKhYWC-1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="dO1CuzB9ofd4jLbudtM5-18" value="- Check it out." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;shadow=1;" parent="1" vertex="1">
-          <mxGeometry x="347.5" y="640" width="120" height="30" as="geometry" />
+          <mxGeometry x="333" y="521" width="155" height="58" as="geometry" />
         </mxCell>
         <mxCell id="6KEPIwF0waiSVqJKhYWC-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="6KEPIwF0waiSVqJKhYWC-1" target="6KEPIwF0waiSVqJKhYWC-3">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="6KEPIwF0waiSVqJKhYWC-1" value="&lt;i&gt;Player &lt;/i&gt;walks&amp;nbsp;&lt;br&gt;towards&amp;nbsp;&lt;br&gt;&lt;i&gt;&lt;b&gt;&lt;u&gt;Obelisk&lt;/u&gt;&lt;/b&gt;&lt;/i&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;shadow=1;" vertex="1" parent="1">
-          <mxGeometry x="347.5" y="690" width="120" height="60" as="geometry" />
+          <mxGeometry x="347.5" y="694" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="6KEPIwF0waiSVqJKhYWC-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;shadow=1;" edge="1" parent="1" source="6KEPIwF0waiSVqJKhYWC-3" target="6KEPIwF0waiSVqJKhYWC-5">
           <mxGeometry relative="1" as="geometry" />
@@ -229,7 +229,19 @@
           <mxGeometry x="305" y="2160" width="120" height="30" as="geometry" />
         </mxCell>
         <mxCell id="6KEPIwF0waiSVqJKhYWC-62" value="&lt;i&gt;Player&lt;/i&gt; lights two&amp;nbsp;&lt;br&gt;more&lt;br&gt;&lt;i&gt;&lt;b&gt;&lt;u&gt;Obelisks&lt;/u&gt;&lt;/b&gt;&lt;/i&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;shadow=1;" vertex="1" parent="1">
-          <mxGeometry x="127" y="2250" width="130" height="60" as="geometry" />
+          <mxGeometry x="127" y="2320" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-67" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="6KEPIwF0waiSVqJKhYWC-63" target="6KEPIwF0waiSVqJKhYWC-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-63" value="&lt;i&gt;Player &lt;/i&gt;explores&amp;nbsp;grassy &lt;br&gt;plane" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="347.5" y="615" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-64" value="&lt;i&gt;Player &lt;/i&gt;explores&amp;nbsp;grassy &lt;br&gt;plane" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="660" y="881" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-69" value="&lt;i&gt;Player &lt;/i&gt;explores&amp;nbsp;grassy &lt;br&gt;plane" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="127" y="2230" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
