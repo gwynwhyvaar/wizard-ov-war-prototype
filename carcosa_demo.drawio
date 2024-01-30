@@ -1,11 +1,11 @@
-<mxfile host="app.diagrams.net" modified="2024-01-30T14:32:52.203Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Edg/120.0.0.0" etag="ud6DEc1JKH9KOkqMQr3W" version="23.0.2" type="github">
+<mxfile host="app.diagrams.net" modified="2024-01-30T14:45:09.081Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Edg/120.0.0.0" etag="1PHhz9SMLtjlUcBQiWCv" version="23.0.2" type="github">
   <diagram name="Page-1" id="q3K5VYzOHpZirdh2A3V9">
     <mxGraphModel dx="1379" dy="831" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="dO1CuzB9ofd4jLbudtM5-14" value="Demo Scene -Gates of Carcosa" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;shadow=1;horizontal=1;verticalAlign=top;align=left;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
-          <mxGeometry x="200" y="360" width="440" height="1510" as="geometry" />
+          <mxGeometry x="200" y="360" width="440" height="1660" as="geometry" />
         </mxCell>
         <mxCell id="dO1CuzB9ofd4jLbudtM5-4" value="Title Scene" style="rounded=0;whiteSpace=wrap;html=1;shadow=1;verticalAlign=top;align=left;fontStyle=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
           <mxGeometry x="200" y="140" width="440" height="200" as="geometry" />
@@ -135,17 +135,45 @@
         <mxCell id="6KEPIwF0waiSVqJKhYWC-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.438;entryY=-0.083;entryDx=0;entryDy=0;entryPerimeter=0;shadow=1;" edge="1" parent="1" source="6KEPIwF0waiSVqJKhYWC-26" target="6KEPIwF0waiSVqJKhYWC-29">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="6KEPIwF0waiSVqJKhYWC-31" value="&lt;i&gt;Player &lt;/i&gt;discovers&lt;i&gt;&amp;nbsp;&lt;/i&gt;&lt;br&gt;an old &lt;b&gt;&lt;u&gt;&lt;i&gt;Temple&lt;/i&gt;&lt;/u&gt;&lt;/b&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;shadow=1;" vertex="1" parent="1">
-          <mxGeometry x="222.5" y="1460" width="130" height="40" as="geometry" />
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="6KEPIwF0waiSVqJKhYWC-31" target="6KEPIwF0waiSVqJKhYWC-32">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="6KEPIwF0waiSVqJKhYWC-32" value="- Investigates temple" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;shadow=1;" vertex="1" parent="1">
-          <mxGeometry x="223" y="1495" width="120" height="30" as="geometry" />
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-31" value="&lt;i&gt;Player &lt;/i&gt;discovers&lt;i&gt;&amp;nbsp;&lt;/i&gt;an &lt;b&gt;&lt;u&gt;&lt;i&gt;Altar&lt;/i&gt;&lt;/u&gt;&lt;/b&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="223" y="1440" width="130" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="6KEPIwF0waiSVqJKhYWC-34" value="&quot;You stand before a Grim structure. A temple of sorts.." style="rounded=1;whiteSpace=wrap;html=1;fontStyle=2;align=left;fillColor=#f4f5c7;shadow=1;" vertex="1" parent="1">
-          <mxGeometry x="224.5" y="1560" width="155" height="60" as="geometry" />
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-32" value="- Investigate" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="228.5" y="1499" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-34" value="&quot;You stand before a Grim structure. An altar of sorts.." style="rounded=1;whiteSpace=wrap;html=1;fontStyle=2;align=left;fillColor=#f4f5c7;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="229.5" y="1560" width="155" height="60" as="geometry" />
         </mxCell>
         <mxCell id="6KEPIwF0waiSVqJKhYWC-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.377;entryY=0.05;entryDx=0;entryDy=0;entryPerimeter=0;shadow=1;" edge="1" parent="1" source="6KEPIwF0waiSVqJKhYWC-32" target="6KEPIwF0waiSVqJKhYWC-34">
           <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;shadow=1;" edge="1" parent="1" source="6KEPIwF0waiSVqJKhYWC-36" target="6KEPIwF0waiSVqJKhYWC-38">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-36" value="- Investigate&lt;br&gt;- Leave altar" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;shadow=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="247" y="1610" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;shadow=1;" edge="1" parent="1" source="6KEPIwF0waiSVqJKhYWC-38" target="6KEPIwF0waiSVqJKhYWC-41">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;shadow=1;" edge="1" parent="1" source="6KEPIwF0waiSVqJKhYWC-38" target="6KEPIwF0waiSVqJKhYWC-40">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="240" y="1720" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-38" value="" style="rhombus;whiteSpace=wrap;html=1;fillColor=#d80073;fontColor=#ffffff;strokeColor=#A50040;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="267" y="1680" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-40" value="Investigate Altar" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0bf4e4;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="210" y="1790" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="6KEPIwF0waiSVqJKhYWC-41" value="Leave Altar" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fd0808;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="467.5" y="1790" width="120" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
