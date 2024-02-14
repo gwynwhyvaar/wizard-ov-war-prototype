@@ -1026,6 +1026,12 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1470370452}
   m_CullTransparentMesh: 1
+--- !u!1 &1536690826 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 7114e66e07f588248b541ca4c213e9d7,
+    type: 3}
+  m_PrefabInstance: {fileID: 1682476643}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1564565992
 GameObject:
   m_ObjectHideFlags: 0
@@ -1295,7 +1301,11 @@ PrefabInstance:
         type: 3}
       insertIndex: -1
       addedObject: {fileID: 954696532}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 7114e66e07f588248b541ca4c213e9d7,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1682476645}
   m_SourcePrefab: {fileID: 100100000, guid: 7114e66e07f588248b541ca4c213e9d7, type: 3}
 --- !u!4 &1682476644 stripped
 Transform:
@@ -1303,6 +1313,22 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 1682476643}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1682476645
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1536690826}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb898c95860c0e46b7047726ca2e38c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _degreesPerSecond: 2
+  _amplitude: 5
+  _frequency: 1
+  _shouldSpinAroundYAxis: 0
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
