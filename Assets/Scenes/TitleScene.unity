@@ -213,7 +213,7 @@ Transform:
   m_GameObject: {fileID: 330585543}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 715, y: 309, z: -502}
+  m_LocalPosition: {x: 715, y: 309, z: -673}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -562,7 +562,7 @@ Transform:
   m_GameObject: {fileID: 609591707}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1223, y: 406, z: 313}
+  m_LocalPosition: {x: 1223, y: 406, z: 202}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -948,7 +948,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Wizard ov War
+  m_text: 'Wizard ov War: Sunless valley'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2d731b8a677101d47bad1f592b1f96aa, type: 2}
   m_sharedMaterial: {fileID: 5321368399727704829, guid: 2d731b8a677101d47bad1f592b1f96aa,
@@ -1012,7 +1012,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 503.4188, w: 72.117645}
+  m_margin: {x: -447.8864, y: 0, z: 503.4188, w: 72.117645}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -1227,32 +1227,32 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 7114e66e07f588248b541ca4c213e9d7,
         type: 3}
       propertyPath: m_LocalScale.x
-      value: 8.796805
+      value: 5.0647607
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7114e66e07f588248b541ca4c213e9d7,
         type: 3}
       propertyPath: m_LocalScale.y
-      value: 8.796805
+      value: 5.0647607
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7114e66e07f588248b541ca4c213e9d7,
         type: 3}
       propertyPath: m_LocalScale.z
-      value: 8.796805
+      value: 5.0647607
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7114e66e07f588248b541ca4c213e9d7,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: 55.13379
+      value: 55.134
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7114e66e07f588248b541ca4c213e9d7,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.00064086914
+      value: 0.00036621
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7114e66e07f588248b541ca4c213e9d7,
         type: 3}
       propertyPath: m_LocalPosition.z
-      value: 57.44928
+      value: 21.894
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7114e66e07f588248b541ca4c213e9d7,
         type: 3}
@@ -1306,6 +1306,10 @@ PrefabInstance:
         type: 3}
       insertIndex: -1
       addedObject: {fileID: 1682476645}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 7114e66e07f588248b541ca4c213e9d7,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1682476646}
   m_SourcePrefab: {fileID: 100100000, guid: 7114e66e07f588248b541ca4c213e9d7, type: 3}
 --- !u!4 &1682476644 stripped
 Transform:
@@ -1329,6 +1333,23 @@ MonoBehaviour:
   _amplitude: 5
   _frequency: 1
   _shouldSpinAroundYAxis: 0
+--- !u!114 &1682476646
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1536690826}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4889099116399cd4c9c9fac3837f2254, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _targetGameObject: {fileID: 1536690826}
+  _expandDuration: 1
+  _breatheIn: {x: 8.796805, y: 8.796805, z: 8.196805}
+  _breathOut: {x: 8.796805, y: 8.796805, z: 8.796805}
+  _isPulsing: 1
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
