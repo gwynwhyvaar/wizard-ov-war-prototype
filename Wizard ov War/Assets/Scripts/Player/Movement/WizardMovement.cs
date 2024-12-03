@@ -26,21 +26,27 @@ public class WizardMovement : MonoBehaviour
             _playerCharacterController.Move(moveDirection.normalized * _movementSpeed * Time.deltaTime);
         }
     }*/
-    [SerializeField] CharacterController _characterController;
+    [SerializeField] private CharacterController _characterController;
 
-    [SerializeField] float _speed = 10f;
-    [SerializeField] float _rotationSpeed = 180f;
+    [SerializeField] private float _speed = 10f;
+    [SerializeField] private float _rotationSpeed = 180f;
 
-    Vector3 _rotation;
-    void HandleMovement()
+    private Vector3 _rotation;
+
+    private void HandleMovement()
     {
-        _rotation = new Vector3(0, Input.GetAxisRaw(PlayerConstants.HORIZONTAL_AXIS_BUTTON_NAME) * _rotationSpeed * Time.deltaTime, 0);
-        Vector3 move = new Vector3(Input.GetAxisRaw(PlayerConstants.STRAFE_AXIS_BUTTON_NAME) * Time.deltaTime, 0, Input.GetAxisRaw(PlayerConstants.VERTICAL_AXIS_BUTTON_NAME) * Time.deltaTime);
+        _rotation = new Vector3(0,
+            Input.GetAxisRaw(PlayerConstants.HORIZONTAL_AXIS_BUTTON_NAME) * _rotationSpeed * Time.deltaTime, 0);
+        var move = new Vector3(Input.GetAxisRaw(PlayerConstants.STRAFE_AXIS_BUTTON_NAME) * Time.deltaTime, 0,
+            Input.GetAxisRaw(PlayerConstants.VERTICAL_AXIS_BUTTON_NAME) * Time.deltaTime);
         move = transform.TransformDirection(move);
 
         _characterController.Move(move * _speed);
         transform.Rotate(_rotation);
     }
 
-    void Update() => HandleMovement();
+    private void Update()
+    {
+        HandleMovement();
+    }
 }

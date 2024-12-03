@@ -1,6 +1,5 @@
 using System;
 using System.Collections;
-
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
@@ -14,10 +13,10 @@ public class WizardOvWarPlayerController : MonoBehaviour
 
     [SerializeField] private float _speed;
     [SerializeField] private float _smoothTime = 0.05f;
-    [SerializeField] float _gravityMultiplier = 3.0f;
+    [SerializeField] private float _gravityMultiplier = 3.0f;
     [SerializeField] private float _jumpPower;
 
-    [SerializeField] int _maxNumberOfJumps = 2;
+    [SerializeField] private int _maxNumberOfJumps = 2;
     [SerializeField] private Movement _movement;
 
     private float _currentVelocity;
@@ -29,17 +28,20 @@ public class WizardOvWarPlayerController : MonoBehaviour
     {
         _characterController = GetComponent<CharacterController>();
     }
+
     private void Update()
     {
         ApplyGravity();
         ApplyRotation();
         ApplyMovement();
     }
+
     public void Move(InputAction.CallbackContext context)
     {
         _input = context.ReadValue<Vector2>();
         _direction = new Vector3(_input.x, 0.0f, _input.y);
     }
+
     private void ApplyRotation()
     {
         if (_input.sqrMagnitude == 0) return;
@@ -49,30 +51,28 @@ public class WizardOvWarPlayerController : MonoBehaviour
         // rotation ...
         transform.rotation = Quaternion.Euler(0.0f, angle, 0.0f);
     }
+
     private void ApplyMovement()
     {
         var targetSpeed = _movement.IsRunning ? _movement.speed * _movement.multiplier : _movement.speed;
-        _movement.CurrentSpeed = Mathf.MoveTowards(_movement.CurrentSpeed, targetSpeed, _movement.acceleration * Time.deltaTime);
+        _movement.CurrentSpeed =
+            Mathf.MoveTowards(_movement.CurrentSpeed, targetSpeed, _movement.acceleration * Time.deltaTime);
         _characterController.Move(_direction * _movement.CurrentSpeed * Time.deltaTime);
     }
+
     private void ApplyGravity()
     {
         if (IsGrounded() && _velocity < 0.0f)
-        {
             _velocity = -1.0f;
-        }
         else
-        {
             _velocity += PlayerConstants.GRAVITY * _gravityMultiplier * Time.deltaTime;
-        }
         _direction.y = _velocity;
         // check if user's position is below a certain position
         if (transform.position.y < -900.0f)
-        {
             // you died screen
             SceneManager.LoadScene("GameOverScene");
-        }
     }
+
     public void Jump(InputAction.CallbackContext context)
     {
         if (!context.started) return;
@@ -83,10 +83,12 @@ public class WizardOvWarPlayerController : MonoBehaviour
         // _velocity = _jumpPower;
         _velocity = _jumpPower / _numberOfJumps;
     }
+
     public void Run(InputAction.CallbackContext context)
     {
         _movement.IsRunning = context.started || context.performed;
     }
+
     private IEnumerator WaitForLanding()
     {
         yield return new WaitUntil(() => !IsGrounded());
@@ -94,8 +96,13 @@ public class WizardOvWarPlayerController : MonoBehaviour
 
         _numberOfJumps = 0;
     }
-    private bool IsGrounded() => _characterController.isGrounded;
+
+    private bool IsGrounded()
+    {
+        return _characterController.isGrounded;
+    }
 }
+
 [Serializable]
 public struct Movement
 {
